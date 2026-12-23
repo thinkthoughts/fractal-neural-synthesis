@@ -37,3 +37,6 @@ python3 rlt/bh-001c-r2/accept.py --out ~/bh-001c-rev2-run
 ```
 
 Accept on `RLT-BH-001C-R2 ACCEPTANCE PASS` with exit 0.
+
+The developer run (`evidence/developer-run/`, code at `c2e38cd`) came from a fresh GitHub clone and passed 73/73, with a disk peak of 1.7 GiB in the
+output folder. Cargo's own download cache is extra.

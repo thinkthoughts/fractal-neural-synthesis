@@ -1,0 +1,3 @@
+$ /home/claude/runr2/work/lean-4.21.0-linux/bin/lean -o /home/claude/runr2/work/lean4export/Export.olean /home/claude/runr2/work/lean4export/Export.lean
+
+exit 0; 4.8 s

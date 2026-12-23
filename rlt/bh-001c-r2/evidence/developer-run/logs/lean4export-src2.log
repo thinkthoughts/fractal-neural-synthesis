@@ -1,0 +1,3 @@
+$ git -C /home/claude/runr2/work/lean4export fetch -q --depth 1 origin df81913eee5519d5a88ae5b0fd701b5298cc29ab
+
+exit 0; 0.5 s

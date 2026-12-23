@@ -1,0 +1,15 @@
+{
+ "export_sha256": "00550d30648914ecbdbc3cc2e610d0f3578457134c82ca7fdb97af22d33d69df",
+ "export_bytes": 6673460,
+ "nanoda_declarations": 1839,
+ "oxilean_totals": {
+  "verified": 1661,
+  "unsupported": 0,
+  "rejected": 0,
+  "wall_ms": 1506
+ },
+ "axioms": [
+  "propext",
+  "Quot.sound"
+ ]
+}

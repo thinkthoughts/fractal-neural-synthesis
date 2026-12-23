@@ -1,0 +1,14 @@
+$ /home/claude/runr2/work/venv/bin/python -B -m unittest discover tests -v
+test_coordinate_reproducibility (test_fractal_core.TestMandelbrotCore.test_coordinate_reproducibility)
+Verify exact byte-level determinism across repeated patch generations. ... ok
+test_patch_generation_bounds (test_fractal_core.TestMandelbrotCore.test_patch_generation_bounds)
+Verify patch generation output dimensions and normalized ratio bounds. ... ok
+test_quadrant_weights_extraction (test_fractal_core.TestMandelbrotCore.test_quadrant_weights_extraction)
+Verify 4-quadrant area extraction maps to valid floating point scalars. ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.037s
+
+OK
+
+exit 0; 1.6 s

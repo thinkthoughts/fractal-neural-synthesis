@@ -1,0 +1,3 @@
+$ git -C /home/claude/runr2/work/nanoda remote add origin https://github.com/ammkrn/nanoda_lib
+
+exit 0; 0.0 s

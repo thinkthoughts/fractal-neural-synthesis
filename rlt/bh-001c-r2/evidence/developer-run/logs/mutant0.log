@@ -1,0 +1,28 @@
+$ /home/claude/runr2/work/lean-4.21.0-linux/bin/lean /home/claude/runr2/work/mutant0.lean
+/home/claude/runr2/work/mutant0.lean:432:9: error: unsolved goals
+case zero
+m : Nat
+gen : Nat → Nat → Generator
+⊢ False
+/home/claude/runr2/work/mutant0.lean:433:14: error: unsolved goals
+case succ
+m : Nat
+gen : Nat → Nat → Generator
+L : Nat
+ih : circuitScale (publishedCircuit m gen L) = publishedScale m gen L
+⊢ 2 ^ (L * m) *
+      (2 ^ 1 *
+        (prodTo (fun k => (gen L k).D * (gen L k).D) (2 * m) *
+          (prodTo (fun l => prodTo (fun k => (gen l k).D * (gen l k).D) (2 * m)) L * 2 ^ m))) =
+    prodTo (fun k => (gen L k).D * (gen L k).D) (2 * m) *
+      (prodTo (fun l => prodTo (fun k => (gen l k).D * (gen l k).D) (2 * m)) L * 2 ^ (L * m + m + 1))
+'PublishedCircuit.gate_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.circuit_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.rotation_unitary' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.R_int_unitary' does not depend on any axioms
+'PublishedCircuit.published_scale' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_scale_pos' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_circuit_unitary' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_bonds_ten' depends on axioms: [propext, Quot.sound]
+
+exit 1; 6.1 s

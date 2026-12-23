@@ -1,0 +1,396 @@
+{
+ "verdict": "PASS",
+ "commit": "c2e38cdc2158772beac2551aeaac17433b023baa",
+ "utc": "2026-12-23T17:04:09Z",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "peak_child_rss_mb": 1465,
+ "peak_output_disk_mib": 1748,
+ "checks": [
+  {
+   "check": "resources",
+   "status": "PASS",
+   "detail": "43.6 GiB free"
+  },
+  {
+   "check": "001C-R2 seal",
+   "status": "PASS",
+   "detail": "all files match"
+  },
+  {
+   "check": "sealed 001A and 001B evidence unchanged",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "previous 001C evidence and acceptance record unchanged",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "kernel binaries",
+   "status": "NOTE",
+   "detail": "{'nanoda': '54afb7ec7eba8d91e7c0d3068175079bacdd9ec91911acc741f8471cceac998b', 'oxilean': '3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f'}"
+  },
+  {
+   "check": "Lean toolchain hash",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Lean version",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Paper 7 archive hash",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "candidate is one commit on the upstream pin",
+   "status": "PASS",
+   "detail": "4cf9b3828a8c on 2a93fe5e2dc0"
+  },
+  {
+   "check": "commit author is Dan Hawkley, with Claude credited",
+   "status": "PASS",
+   "detail": "Dan Hawkley <113205256+thinkthoughts@users.noreply.github.com>"
+  },
+  {
+   "check": "candidate touches only the registered files",
+   "status": "PASS",
+   "detail": "{'.github/workflows/lean4-verify.yml': 'M', 'lean/PublishedCircuitUnitarity.lean': 'A', 'lean/README.md': 'M', 'lean/SHA256SUMS.txt': 'M', 'lean/THEOREM_INVENTORY.json': 'M'}"
+  },
+  {
+   "check": "existing proof files are byte-identical",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "contributed file matches its registered hash",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "everything after the header comment equals the previously accepted file",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "header states the corrected normalization, old claim removed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "file header states licence, AI assistance, even scope and normalization",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "ported exporter compiles",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream workflow read, new step present",
+   "status": "PASS",
+   "detail": "7 steps"
+  },
+  {
+   "check": "upstream CI: Verify SHA-256 Checksums of Frozen Proof Files",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream CI: Audit Static Purity & Theorem Inventory Parity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream CI: Install Lean 4.21.0 via elan",
+   "status": "NOTE",
+   "detail": "replaced by the pinned Lean 4.21.0 binaries"
+  },
+  {
+   "check": "upstream CI: Verify Lean Toolchain Version",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream CI: Kernel-Check XorBoundaryProof.lean (arXiv:2612.10752)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream CI: Kernel-Check WerracleProofV3.lean (arXiv:2609.33066)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream CI: Kernel-Check PublishedCircuitUnitarity.lean (Paper 7 v6.0 companion)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "PR checklist: pytest passes",
+   "status": "PASS",
+   "detail": "['3 passed in 1.32s']"
+  },
+  {
+   "check": "PR checklist: core synthesis exits 0 and solves NAND and NOR",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "core synthesis XOR search",
+   "status": "NOTE",
+   "detail": "solution reported: base False, candidate False"
+  },
+  {
+   "check": "PR checklist: core synthesis output equals the base, and repeats",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "PR checklist: XOR composite network solves XOR, same as the base",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "PR checklist: src/ and tests/ are byte-identical to the base",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream general CI: flake8 and unittest",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "BlackHoleV6 compiles without warnings",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "BlackHoleV6: axioms equal the registered set for all 20 theorems",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "BlackHoleV6: export declares only standard axioms",
+   "status": "PASS",
+   "detail": "['propext', 'Quot.sound', 'Classical.choice']"
+  },
+  {
+   "check": "BlackHoleV6: export equals Lean's own terms",
+   "status": "PASS",
+   "detail": "['compared 1955 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]']"
+  },
+  {
+   "check": "BlackHoleV6: export contains every registered theorem",
+   "status": "PASS",
+   "detail": "945 theorems, 1955 declarations"
+  },
+  {
+   "check": "BlackHoleV6: Nanoda accepts every exported declaration",
+   "status": "PASS",
+   "detail": "1955 of 1955 declarations"
+  },
+  {
+   "check": "BlackHoleV6: OxiLean accepts, every theorem listed",
+   "status": "PASS",
+   "detail": "{'verified': 1770, 'unsupported': 0, 'rejected': 0}"
+  },
+  {
+   "check": "PublishedCircuitUnitarity compiles without warnings",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "PublishedCircuitUnitarity: axioms equal the registered set for all 8 theorems",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "PublishedCircuitUnitarity: export declares only standard axioms",
+   "status": "PASS",
+   "detail": "['propext', 'Quot.sound']"
+  },
+  {
+   "check": "PublishedCircuitUnitarity: export equals Lean's own terms",
+   "status": "PASS",
+   "detail": "['compared 1839 constants, 0 mismatches, axioms #[propext, Quot.sound]']"
+  },
+  {
+   "check": "PublishedCircuitUnitarity: export contains every registered theorem",
+   "status": "PASS",
+   "detail": "888 theorems, 1839 declarations"
+  },
+  {
+   "check": "PublishedCircuitUnitarity: Nanoda accepts every exported declaration",
+   "status": "PASS",
+   "detail": "1839 of 1839 declarations"
+  },
+  {
+   "check": "PublishedCircuitUnitarity: OxiLean accepts, every theorem listed",
+   "status": "PASS",
+   "detail": "{'verified': 1661, 'unsupported': 0, 'rejected': 0}"
+  },
+  {
+   "check": "Bridge compiles without warnings",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Bridge: axioms equal the registered set for all 3 theorems",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Bridge: export declares only standard axioms",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "Bridge: export equals Lean's own terms",
+   "status": "PASS",
+   "detail": "['compared 252 constants, 0 mismatches, axioms #[]']"
+  },
+  {
+   "check": "Bridge: export contains every registered theorem",
+   "status": "PASS",
+   "detail": "28 theorems, 252 declarations"
+  },
+  {
+   "check": "Bridge: Nanoda accepts every exported declaration",
+   "status": "PASS",
+   "detail": "252 of 252 declarations"
+  },
+  {
+   "check": "Bridge: OxiLean accepts, every theorem listed",
+   "status": "PASS",
+   "detail": "{'verified': 193, 'unsupported': 0, 'rejected': 0}"
+  },
+  {
+   "check": "Refutations compiles without warnings",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Refutations: axioms equal the registered set for all 9 theorems",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Refutations: export declares only standard axioms",
+   "status": "PASS",
+   "detail": "['propext', 'Quot.sound']"
+  },
+  {
+   "check": "Refutations: export equals Lean's own terms",
+   "status": "PASS",
+   "detail": "['compared 1703 constants, 0 mismatches, axioms #[propext, Quot.sound]']"
+  },
+  {
+   "check": "Refutations: export contains every registered theorem",
+   "status": "PASS",
+   "detail": "766 theorems, 1703 declarations"
+  },
+  {
+   "check": "Refutations: Nanoda accepts every exported declaration",
+   "status": "PASS",
+   "detail": "1703 of 1703 declarations"
+  },
+  {
+   "check": "Refutations: OxiLean accepts, every theorem listed",
+   "status": "PASS",
+   "detail": "{'verified': 1525, 'unsupported': 0, 'rejected': 0}"
+  },
+  {
+   "check": "control: axiom audit rejects 6 bad theorems and accepts the honest one",
+   "status": "PASS",
+   "detail": "{'Controls.uses_hidden': True, 'Controls.uses_lookalike_namespace': True, 'Controls.uses_lookalike_suffix': True, 'Controls.uses_sorry': True, 'Controls.uses_native': True, 'Controls.uses_allowed_but_unregistered': True, 'Controls.honest': False}"
+  },
+  {
+   "check": "control: Nanoda rejects a wrong statement on the main theorem",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: OxiLean rejects exactly that declaration",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: round trip detects the swap",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control export written",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: export scan finds the hidden axiom",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: Nanoda refuses the hidden axiom",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "OxiLean on the hidden-axiom export",
+   "status": "NOTE",
+   "detail": "exit 0, {'verified': 9, 'unsupported': 0, 'rejected': 0, 'wall_ms': 1}: plain replay checks proofs and leaves axiom policy to the audit"
+  },
+  {
+   "check": "control: an empty export passes Nanoda and is rejected by the declaration count",
+   "status": "PASS",
+   "detail": "Nanoda ok=True, 0 declarations"
+  },
+  {
+   "check": "control: Lean rejects a mutant (normalization: one extra factor 2)",
+   "status": "PASS",
+   "detail": "published_circuit_unitary: propext, sorryAx, Quot.sound"
+  },
+  {
+   "check": "control: Lean rejects a mutant (normalization: R factors left out)",
+   "status": "PASS",
+   "detail": "published_circuit_unitary: propext, sorryAx, Quot.sound"
+  },
+  {
+   "check": "control: Lean rejects a mutant (gate scale D in place of D squared)",
+   "status": "PASS",
+   "detail": "rotation_unitary: propext, sorryAx, Quot.sound"
+  },
+  {
+   "check": "control: Lean rejects a mutant (gate scale 1 for the unnormalized R)",
+   "status": "PASS",
+   "detail": "R_int_unitary: sorryAx"
+  },
+  {
+   "check": "control: Lean rejects a mutant (composition: scales added)",
+   "status": "PASS",
+   "detail": "circuit_preserves_inner: propext, sorryAx, Quot.sound"
+  },
+  {
+   "check": "control: Lean rejects a mutant (composition: a gate skipped)",
+   "status": "PASS",
+   "detail": "circuit_preserves_inner: propext, sorryAx, Quot.sound"
+  },
+  {
+   "check": "control: Lean rejects a mutant (composition: R on one qubit twice)",
+   "status": "PASS",
+   "detail": "published_circuit_unitary: propext, sorryAx, Quot.sound"
+  },
+  {
+   "check": "Lean circuit equals the published simulation (n = 10, depth 16, seed 0)",
+   "status": "PASS",
+   "detail": "n=10 depth=16: 240 gates, 1024 amplitudes, max difference 6.47e-16, exact norm = scale = formula: True (9638 bits), reordered control differs by 6.94e-02"
+  }
+ ]
+}

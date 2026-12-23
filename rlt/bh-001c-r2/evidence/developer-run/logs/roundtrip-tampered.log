@@ -1,0 +1,5 @@
+$ /home/claude/runr2/work/lean-4.21.0-linux/bin/lean --run /home/claude/clean_r2/rlt/bh-001c-r2/lean/RoundTrip.lean PublishedCircuitUnitarity /home/claude/runr2/work/tampered.ndjson
+MISMATCH PublishedCircuit.published_circuit_unitary
+compared 1839 constants, 1 mismatches, axioms #[propext, Quot.sound]
+
+exit 1; 6.4 s

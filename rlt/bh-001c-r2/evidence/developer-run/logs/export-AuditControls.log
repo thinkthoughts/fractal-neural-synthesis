@@ -1,0 +1,3 @@
+$ /home/claude/runr2/work/lean-4.21.0-linux/bin/lean --run /home/claude/runr2/work/lean4export/Main.lean AuditControls -- Controls.uses_hidden
+
+exit 0; 1.7 s

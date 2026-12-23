@@ -1,0 +1,5 @@
+$ /home/claude/runr2/work/venv/bin/python -B -m pytest -q -p no:cacheprovider tests/
+...                                                                      [100%]
+3 passed in 1.45s
+
+exit 0; 2.3 s

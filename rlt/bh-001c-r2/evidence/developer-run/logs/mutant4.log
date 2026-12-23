@@ -1,0 +1,41 @@
+$ /home/claude/runr2/work/lean-4.21.0-linux/bin/lean /home/claude/runr2/work/mutant4.lean
+/home/claude/runr2/work/mutant4.lean:319:56: error: tactic 'rfl' failed, the left-hand side
+  (ofInt (g.scale * circuitScale C)).mul (inner ψ φ)
+is not definitionally equal to the right-hand side
+  (ofInt (circuitScale (g :: C))).mul (inner ψ φ)
+case cons
+n : Nat
+g : ScaledGate n
+C : List (ScaledGate n)
+ih : ∀ (ψ φ : State n), inner (run (gates C) ψ) (run (gates C) φ) = (ofInt (circuitScale C)).mul (inner ψ φ)
+ψ φ : State n
+⊢ (ofInt (g.scale * circuitScale C)).mul (inner ψ φ) = (ofInt (circuitScale (g :: C))).mul (inner ψ φ)
+/home/claude/runr2/work/mutant4.lean:406:16: error: unsolved goals
+case cons
+n : Nat
+E : List (ScaledGate n)
+g : ScaledGate n
+C : List (ScaledGate n)
+ih : circuitScale (C ++ E) = circuitScale C * circuitScale E
+⊢ g.scale + circuitScale C * circuitScale E = (g.scale + circuitScale C) * circuitScale E
+/home/claude/runr2/work/mutant4.lean:412:14: error: unsolved goals
+case succ
+N : Nat
+f : Nat → Int
+n : Nat
+ih :
+  ∀ (G : Fin n → ScaledGate N),
+    (∀ (k : Fin n), (G k).scale = f ↑k) → circuitScale (List.map G (List.finRange n)) = prodTo f n
+G : Fin (n + 1) → ScaledGate N
+h : ∀ (k : Fin (n + 1)), (G k).scale = f ↑k
+⊢ prodTo f n * (f n + 1) = prodTo f n * f n
+'PublishedCircuit.gate_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.circuit_preserves_inner' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.rotation_unitary' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.R_int_unitary' does not depend on any axioms
+'PublishedCircuit.published_scale' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_scale_pos' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_circuit_unitary' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_bonds_ten' depends on axioms: [propext, Quot.sound]
+
+exit 1; 5.8 s

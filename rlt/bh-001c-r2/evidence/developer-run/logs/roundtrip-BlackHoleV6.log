@@ -1,0 +1,4 @@
+$ /home/claude/runr2/work/lean-4.21.0-linux/bin/lean --run /home/claude/clean_r2/rlt/bh-001c-r2/lean/RoundTrip.lean BlackHoleV6 /home/claude/runr2/work/BlackHoleV6.ndjson
+compared 1955 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]
+
+exit 0; 5.5 s

@@ -1,0 +1,4 @@
+$ /home/claude/runr2/work/oxilean-verify --limits corpus --quiet --no-color --json-full --json /home/claude/runr2/work/Bridge.oxi.json /home/claude/runr2/work/Bridge.ndjson
+193 verified · 0 unsupported · 0 rejected
+
+exit 0; 0.1 s
