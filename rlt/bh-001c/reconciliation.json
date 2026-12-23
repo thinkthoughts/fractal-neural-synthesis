@@ -1,0 +1,70 @@
+{
+ "schema": "rlt-bh-author-reconciliation/1",
+ "author_response_date": "2026-12-23",
+ "respondent": "Volkan Dağlı",
+ "channel": "public",
+ "source": "relayed by Dan Hawkley; original not located in this session",
+ "source_url": null,
+ "response_to": "dfe7a960524152cb61501f454c49002d25661b24",
+ "checked_on": "2026-12-23",
+ "zenodo_latest_version": "6.0 (25433516)",
+ "upstream_master": "2a93fe5e2dc071697514998f0df4abe8d5d9f402",
+ "findings": [
+  {
+   "finding": "R wording: non-Clifford-compatible",
+   "acknowledged": true,
+   "fix_committed_for": "v6.1",
+   "implemented": false
+  },
+  {
+   "finding": "Theorem 13 cited for all steps",
+   "acknowledged": true,
+   "fix_committed_for": "v6.1",
+   "implemented": false
+  },
+  {
+   "finding": "Table 5 row 17: norm preservation",
+   "acknowledged": true,
+   "fix_committed_for": "v6.1",
+   "implemented": false
+  },
+  {
+   "finding": "Table 5 row 14: determinant link",
+   "acknowledged": true,
+   "fix_committed_for": "v6.1",
+   "implemented": false
+  },
+  {
+   "finding": "Table 2: Haar row",
+   "acknowledged": true,
+   "fix_committed_for": "v6.1",
+   "implemented": false
+  },
+  {
+   "finding": "Section 7: 40-core R2",
+   "acknowledged": true,
+   "fix_committed_for": "v6.1",
+   "implemented": false
+  },
+  {
+   "finding": "Repository licence",
+   "acknowledged": true,
+   "fix_committed_for": "v6.1",
+   "implemented": false
+  }
+ ],
+ "clarifications": {
+  "zenodo_lean_and_scripts_licence": "CC-BY-4.0",
+  "cayley_map": "chosen for trig-free exact Q[i] arithmetic"
+ },
+ "invitation": {
+  "scope": "whole-circuit unitarity pull request",
+  "attribution": "Dan Hawkley and RLT",
+  "status": "accepted; candidate prepared, PR not opened"
+ },
+ "not_addressed": [
+  "axis-overlap results",
+  "H5 NOT ESTABLISHED",
+  "mixed iSWAP results"
+ ]
+}

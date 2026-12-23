@@ -1,0 +1,129 @@
+{
+ "note": "Registered axiom set of every headline theorem. The BlackHoleV6 sets equal Table 5 of the paper.",
+ "BlackHoleV6": {
+  "BlackHoleV6.Z9.ring_closure_add_mul": [
+   "propext"
+  ],
+  "BlackHoleV6.Z9.I3_ideal_absorption": [
+   "propext"
+  ],
+  "BlackHoleV6.Z9.Kerror_inter_I3_exact": [],
+  "BlackHoleV6.Z9.dr_semiring_homomorphism": [
+   "propext"
+  ],
+  "BlackHoleV6.Z9.discrete_cotangent_vanishes": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.GKP.phi_enc_isometry": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.GKP.dual_retraction_left_inverse": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.GKP.projector_idempotent_self_adjoint": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.GKP.knill_laflamme_gauge_decoupling": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.YangBaxter.R_unitary": [],
+  "BlackHoleV6.YangBaxter.yang_baxter_eq": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.YangBaxter.entangling_maximal_concurrence": [],
+  "BlackHoleV6.YangBaxter.cayley_su2_unitary": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.NiemeierA8.cartan_A8_det_and_invariants": [],
+  "BlackHoleV6.NiemeierA8.cartan_A8_positive_definite": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.NiemeierA8.glue_code_27_even_integral_no_extra_roots": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.Horizon.pure_state_purity_and_complementarity": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.Horizon.horizon_stress_quenching": [],
+  "BlackHoleV6.Horizon.raychaudhuri_defocusing_pos": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.Horizon.discrete_div_curl_zero": [
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "PublishedCircuitUnitarity": {
+  "PublishedCircuit.gate_preserves_inner": [
+   "propext",
+   "Quot.sound"
+  ],
+  "PublishedCircuit.circuit_preserves_inner": [
+   "propext",
+   "Quot.sound"
+  ],
+  "PublishedCircuit.rotation_unitary": [
+   "propext",
+   "Quot.sound"
+  ],
+  "PublishedCircuit.R_int_unitary": [],
+  "PublishedCircuit.published_scale": [
+   "propext",
+   "Quot.sound"
+  ],
+  "PublishedCircuit.published_scale_pos": [
+   "propext",
+   "Quot.sound"
+  ],
+  "PublishedCircuit.published_circuit_unitary": [
+   "propext",
+   "Quot.sound"
+  ],
+  "PublishedCircuit.published_bonds_ten": [
+   "propext",
+   "Quot.sound"
+  ]
+ },
+ "Bridge": {
+  "Bridge.gate_is_published": [],
+  "Bridge.D_is_published": [],
+  "Bridge.rotation_is_published": []
+ },
+ "Refutations": {
+  "Refutations.R_scale_one_false": [],
+  "Refutations.R_scale_four_false": [],
+  "Refutations.rotation_scale_D_false": [],
+  "Refutations.one_layer_value": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Refutations.sum_of_scales_false": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Refutations.missing_gate_factor_false": [
+   "propext",
+   "Quot.sound"
+  ],
+  "Refutations.cnot_unitary": [],
+  "Refutations.equal_qubits_false": [
+   "propext"
+  ],
+  "Refutations.projector_has_no_scale": [
+   "propext",
+   "Quot.sound"
+  ]
+ }
+}
