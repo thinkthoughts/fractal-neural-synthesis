@@ -1,0 +1,4 @@
+$ /home/claude/runc/work/lean-4.21.0-linux/bin/lean --run /home/claude/clean_e/rlt/bh-001c/lean/RoundTrip.lean Refutations /home/claude/runc/work/Refutations.ndjson
+compared 1703 constants, 0 mismatches, axioms #[propext, Quot.sound]
+
+exit 0; 3.6 s

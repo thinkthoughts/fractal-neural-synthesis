@@ -1,0 +1,3 @@
+$ git -C /home/claude/runc/work/candidate checkout -q FETCH_HEAD
+
+exit 0; 2.1 s

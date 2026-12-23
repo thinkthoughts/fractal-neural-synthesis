@@ -1,0 +1,4 @@
+$ /home/claude/runc/work/venv/bin/python -B /home/claude/clean_e/rlt/bh-001c/scripts/evaluate.py /home/claude/runc/work/lean-4.21.0-linux/bin/lean /home/claude/runc/work/mod /home/claude/runc/work 5 16
+n=10 depth=16: 240 gates, 1024 amplitudes, max difference 6.47e-16, exact norm = scale = formula: True (9638 bits), reordered control differs by 6.94e-02
+
+exit 0; 47.8 s

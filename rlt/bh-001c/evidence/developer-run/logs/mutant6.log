@@ -1,0 +1,23 @@
+$ /home/claude/runc/work/lean-4.21.0-linux/bin/lean /home/claude/runc/work/mutant6.lean
+/home/claude/runc/work/mutant6.lean:377:80: error: type mismatch
+  congrArg Fin.val h
+has type
+  ↑(bond m l k).fst = ↑(bond m l k).snd : Prop
+but is expected to have type
+  (2 * ↑k + l % 2) % (2 * m) = (2 * ↑k + 1 + l % 2) % (2 * m) : Prop
+/home/claude/runc/work/mutant6.lean:463:2: error: tactic 'decide' proved that the proposition
+  List.map (fun k => (↑(bond 5 0 k).fst, ↑(bond 5 0 k).snd)) (List.finRange 5) =
+      [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9)] ∧
+    List.map (fun k => (↑(bond 5 1 k).fst, ↑(bond 5 1 k).snd)) (List.finRange 5) =
+      [(1, 2), (3, 4), (5, 6), (7, 8), (9, 0)]
+is false
+'PublishedCircuit.gate_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.circuit_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.rotation_unitary' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.R_int_unitary' does not depend on any axioms
+'PublishedCircuit.published_scale' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_scale_pos' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_circuit_unitary' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_bonds_ten' depends on axioms: [propext, sorryAx, Quot.sound]
+
+exit 1; 5.3 s

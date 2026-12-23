@@ -1,0 +1,12 @@
+{
+ "export_sha256": "fd0e8a38ae166bb12fe804d1676760ac697a768bc008dc263f503390598a2651",
+ "export_bytes": 415480,
+ "nanoda_declarations": 252,
+ "oxilean_totals": {
+  "verified": 193,
+  "unsupported": 0,
+  "rejected": 0,
+  "wall_ms": 40
+ },
+ "axioms": []
+}

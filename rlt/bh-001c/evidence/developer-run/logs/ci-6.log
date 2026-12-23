@@ -1,0 +1,19 @@
+$ bash -e -c set -o pipefail
+lean lean/PublishedCircuitUnitarity.lean 2>&1 | tee /tmp/circuit_check.log
+if grep -E "warning:|error:|sorryAx|trustCompiler" /tmp/circuit_check.log; then
+  echo "FAILED: forbidden diagnostic or axiom detected in PublishedCircuitUnitarity.lean"
+  exit 1
+fi
+echo "PASS: PublishedCircuitUnitarity.lean verified cleanly with 0 warnings, 0 sorry, 0 trustCompiler"
+
+'PublishedCircuit.gate_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.circuit_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.rotation_unitary' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.R_int_unitary' does not depend on any axioms
+'PublishedCircuit.published_scale' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_scale_pos' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_circuit_unitary' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_bonds_ten' depends on axioms: [propext, Quot.sound]
+PASS: PublishedCircuitUnitarity.lean verified cleanly with 0 warnings, 0 sorry, 0 trustCompiler
+
+exit 0; 5.8 s

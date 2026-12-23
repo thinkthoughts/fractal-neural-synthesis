@@ -1,0 +1,24 @@
+$ /home/claude/runc/work/lean-4.21.0-linux/bin/lean /home/claude/runc/work/mutant3.lean
+/home/claude/runc/work/mutant3.lean:354:64: error: tactic 'decide' proved that the proposition
+  ∀ (x x' y y' : Bool),
+    (sumBit fun r => sumBit fun r' => (R_int r r' x x').conj.mul (R_int r r' y y')) =
+      if x = y ∧ x' = y' then ofInt 1 else ofInt 0
+is false
+/home/claude/runc/work/mutant3.lean:387:101: error: Application type mismatch: In the application
+  ⟨PublishedCircuit.bond_distinct m l k, R_int_unitary⟩
+the argument
+  R_int_unitary
+has type
+  Unitary4 1 R_int : Prop
+but is expected to have type
+  Unitary4 2 R_int : Prop
+'PublishedCircuit.gate_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.circuit_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.rotation_unitary' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.R_int_unitary' depends on axioms: [sorryAx]
+'PublishedCircuit.published_scale' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_scale_pos' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_circuit_unitary' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_bonds_ten' depends on axioms: [propext, Quot.sound]
+
+exit 1; 5.0 s

@@ -1,0 +1,7 @@
+$ /home/claude/runc/work/nanoda_bin /home/claude/runc/work/tampered.nanoda.json
+
+thread 'thread_1' (4012) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+exit 101; 0.3 s
