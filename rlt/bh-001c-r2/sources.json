@@ -1,0 +1,61 @@
+{
+ "schema": "rlt-bh-001c-sources/3",
+ "candidate": {
+  "url": "https://github.com/thinkthoughts/fractal-neural-synthesis",
+  "branch": "rlt-bh-001c-r2",
+  "commit": "4cf9b3828a8cb483048036818a7359b9b39ecfff",
+  "upstream": "https://github.com/pCwOrM/fractal-neural-synthesis",
+  "upstream_branch": "master",
+  "upstream_pin": "2a93fe5e2dc071697514998f0df4abe8d5d9f402",
+  "file_sha256": "f7f6ff2564f6a0b1c49f8459e64119c4a76d19707b62544a13203b9e00e7fb48",
+  "changes": {
+   ".github/workflows/lean4-verify.yml": "M",
+   "lean/PublishedCircuitUnitarity.lean": "A",
+   "lean/README.md": "M",
+   "lean/SHA256SUMS.txt": "M",
+   "lean/THEOREM_INVENTORY.json": "M"
+  },
+  "author": "Dan Hawkley <113205256+thinkthoughts@users.noreply.github.com>",
+  "co_author": "Claude <noreply@anthropic.com>",
+  "file_licence": "CC-BY-4.0 (confirmed by Dan Hawkley, 2026-12-23)",
+  "supersedes": {
+   "commit": "63f5a2454754d63133f625e85ca04848645ec16f",
+   "evidence": "5ca9887698775405da438166bba95a21100f9c62",
+   "acceptance": "14918cf200f6b1cd212c7f855155eac68676f6cf",
+   "difference": "one sentence in the header comment, and the checksums and byte count that follow from it"
+  },
+  "code_after_header_sha256": "1d7592fd858dc9298842b9b8cd799fbaad9dc1653f32cc9c794a0d7bfa0b3485"
+ },
+ "supplementary": {
+  "url": "https://zenodo.org/api/records/25433516/files/supplementary_v6.zip/content",
+  "sha256": "ec0a8512c436780dfac6da3513fca1ad8ab2d08665410e04e0de349fb21d548c"
+ },
+ "lean_toolchain": {
+  "version": "4.21.0",
+  "url": "https://github.com/leanprover/lean4/releases/download/v4.21.0/lean-4.21.0-linux.tar.zst",
+  "sha256": "455c6df09d5bd54d2a51b137939c47e2dda816d512ac789c4b3642c9bf98bde8"
+ },
+ "lean4export": {
+  "url": "https://github.com/leanprover/lean4export",
+  "commit": "df81913eee5519d5a88ae5b0fd701b5298cc29ab",
+  "license": "Apache-2.0",
+  "note": "Built on Lean 4.21.0 with lean/lean4export-4.21.patch (four API-name changes). RoundTrip.lean checks its output against Lean's own terms."
+ },
+ "nanoda": {
+  "url": "https://github.com/ammkrn/nanoda_lib",
+  "commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "cargo": [],
+  "binary": "nanoda_bin"
+ },
+ "oxilean": {
+  "url": "https://github.com/thinkthoughts/oxilean",
+  "commit": "fb610ffe3c2b3228f0ce064af50f89efe50ba484",
+  "upstream_tree": "906967a92fe89636fbf6c03b4baba748c0d30345",
+  "cargo": [
+   "-p",
+   "oxilean-verify"
+  ],
+  "binary": "oxilean-verify",
+  "note": "RLT-OXI-001 branch: upstream tree plus an RLT-generated Cargo.lock"
+ }
+}
