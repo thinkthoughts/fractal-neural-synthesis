@@ -67,4 +67,10 @@ def braid_sites(with_locals):
     return cnt, sites
 out["two_qubit_gates"], out["adjacent_R_sites_upstream_circuit"] = braid_sites(True)
 out["adjacent_R_sites_control_without_locals"] = braid_sites(False)[1]
+# R brickwork without locals: largest one-qubit entropy after 10 and 20 layers (0 for all qubits means a product state)
+pr = {}
+def q1(l, s):
+    if l + 1 in (5, 10, 20): pr[l + 1] = max(float(entropy(np.moveaxis(s.reshape([1] + [2] * n), q + 1, 1).reshape(1, -1), 1, n)[0]) for q in range(n))
+run(np.broadcast_to(np.eye(2, dtype=complex), (1, 20, n, 2, 2)), R, n, 20, hook=q1)
+out["pure_R_brickwork_max_one_qubit_entropy"] = pr
 json.dump(out, open(sys.argv[1], "w"), indent=1); print(json.dumps(out, indent=1))

@@ -78,5 +78,10 @@
  "control_plain_cnot_overlap_max": 0.06041579616893379,
  "two_qubit_gates": 80,
  "adjacent_R_sites_upstream_circuit": 0,
- "adjacent_R_sites_control_without_locals": 75
+ "adjacent_R_sites_control_without_locals": 75,
+ "pure_R_brickwork_max_one_qubit_entropy": {
+  "5": 0.6931471805599465,
+  "10": 8.215650382226124e-15,
+  "20": 1.7097434579227262e-14
+ }
 }

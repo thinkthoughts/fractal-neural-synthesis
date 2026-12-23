@@ -121,7 +121,7 @@ test("A4 no exact-arithmetic saving", x["yb"]["state_bytes"] >= x["cnot"]["state
 q = e3["cayley_1000"]["exact"]; test("exact Cayley product unitary to 1000 steps, control rejected", all(v["exact_unitary"] for v in q.values()) and not e3["cayley_1000"]["control_corrupted_step_is_unitary"], f"{q['1000']['reduced_denominator_bits']} bits")
 k = e3["control_nonunitary_gate"]; test("state-norm test misses a non-unitary gate that the full test catches", k["state_norm_error_from_zero_state"] < 1e-12 and k["full_unitarity_error"] > .1, k)
 test("A5 no robustness advantage", all(v["paired_yb_minus_cnot"][2] > 0 for v in e2["over_rotation"]))
-test("A7 pure braids do not reach the Page curve", e4["random_braid_words"]["r2"] < .8 and e4["random_braid_words"]["max_distance_of_S_over_ln2_from_integer"] < 1e-9, e4["random_braid_words"]["r2"])
+test("A7 pure braids do not reach the Page curve", e4["random_braid_words"]["r2"] < .8 and e4["random_braid_words"]["max_distance_of_S_over_ln2_from_integer"] < 1e-9 and g["pure_R_brickwork_max_one_qubit_entropy"]["10"] < 1e-10 < g["pure_R_brickwork_max_one_qubit_entropy"]["5"], e4["random_braid_words"]["r2"])
 s = e6["summary"]; test("D1 Haar negative control is valid", sum(s[f"haar_depth{d}"]["ci95"][0] > 0 or s[f"haar_depth{d}"]["ci95"][1] < 0 for d in (4, 8, 16)) < 2)
 test("D1 YBE-linked effect with published sampling", all(s[f"cayley_depth{d}"]["ci95"][1] < 0 for d in (4, 8, 16)), s["cayley_depth16"]["ybe_exact_minus_p_equals_q_nats"])
 test("40-core curve recomputed; removing model terms raises R2", abs(e7["r2_full_model"] - .982215) < 1e-5 and e7["r2_without_Z9_term"] > e7["r2_full_model"] and e7["r2_without_both_and_switch_at_true_crossing"] > .999999, e7["r2_full_model"])
