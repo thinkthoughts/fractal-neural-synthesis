@@ -11,7 +11,7 @@ import argparse, hashlib, json, os, pathlib, platform, re, resource, shutil, sub
 HERE = pathlib.Path(__file__).resolve().parent; A, B, REP = (HERE.parent / d for d in ("bh-001a", "bh-001b", "bh-001-report")); sys.path.insert(0, str(B / "scripts")); sys.dont_write_bytecode = True
 from rules import axiom_audit, export_axioms, export_counts   # sealed 001B rules, unchanged
 ap = argparse.ArgumentParser(); ap.add_argument("--out", required=True)
-for o, h in (("lean-bin", "Lean 4.21.0 bin directory"), ("python", "interpreter with numpy>=2, scipy, zstandard, pyyaml"), ("nanoda", "nanoda_bin built from the pin"), ("oxilean", "oxilean-verify built from the pin")): ap.add_argument("--" + o, help=h)
+for o, h in (("lean-bin", "Lean 4.21.0 bin directory"), ("python", "interpreter with numpy>=2, scipy, zstandard, pyyaml, matplotlib, pytest, flake8"), ("nanoda", "nanoda_bin built from the pin"), ("oxilean", "oxilean-verify built from the pin")): ap.add_argument("--" + o, help=h)
 ap.add_argument("--candidate-url", help="fetch the candidate from another clone (same pinned commit)")
 args = ap.parse_args(); OUT = pathlib.Path(args.out).expanduser().resolve()
 if OUT.exists() and any(OUT.iterdir()): sys.exit(f"{OUT} is not empty; choose a new directory")
@@ -68,7 +68,7 @@ try:
     if args.python: py = args.python
     else:
         venv.create(W / "venv", with_pip=True); py = W / "venv/bin/python"
-        if sh("pip", [py, "-m", "pip", "install", "-q", "--no-cache-dir", "numpy>=2,<3", "scipy", "zstandard", "pyyaml"]).returncode: raise RuntimeError("pip install failed")
+        if sh("pip", [py, "-m", "pip", "install", "-q", "--no-cache-dir", "numpy>=2,<3", "scipy", "zstandard", "pyyaml", "matplotlib>=3.8", "pytest", "flake8"]).returncode: raise RuntimeError("pip install failed")
     def source(name, env=ENV):
         s = SRC[name]; d = W / name
         for i, c in enumerate((["git", "init", "-q", d], ["git", "-C", d, "remote", "add", "origin", s["url"]], *([["git", "-C", d, "config", "remote.origin.promisor", "true"], ["git", "-C", d, "sparse-checkout", "set", *s["sparse"]]] if "sparse" in s else []), ["git", "-C", d, "fetch", "-q", "--depth", "1", *(["--filter=blob:none"] if "sparse" in s else []), "origin", s["commit"]], ["git", "-C", d, "checkout", "-q", "FETCH_HEAD"])):
@@ -105,13 +105,15 @@ sh("environment", [py, "-c", "import numpy,scipy,sys,platform;print(sys.version,
 
 # ---- the candidate: scope of the change
 C = W / "candidate"; K = SRC["candidate"]; url = args.candidate_url or K["url"]
-for i, c in enumerate((["git", "init", "-q", C], ["git", "-C", C, "sparse-checkout", "set", "lean", ".github"], ["git", "-C", C, "fetch", "-q", "--depth", "2", "--filter=blob:none", url, K["commit"]], ["git", "-C", C, "remote", "add", "origin", url], ["git", "-C", C, "config", "remote.origin.promisor", "true"], ["git", "-C", C, "checkout", "-q", "FETCH_HEAD"])):
+for i, c in enumerate((["git", "init", "-q", C], ["git", "-C", C, "sparse-checkout", "set", "lean", ".github", "src", "tests"], ["git", "-C", C, "fetch", "-q", "--depth", "2", "--filter=blob:none", url, K["commit"]], ["git", "-C", C, "remote", "add", "origin", url], ["git", "-C", C, "config", "remote.origin.promisor", "true"], ["git", "-C", C, "checkout", "-q", "FETCH_HEAD"])):
     if sh(f"candidate{i}", c).returncode: record("candidate fetch", "BLOCKED", f"see logs/candidate{i}.log"); finish()
 g = lambda *a: subprocess.run(["git", "-C", C, *a], text=True, capture_output=True).stdout.strip()
 test("candidate is one commit on the upstream pin", g("rev-parse", "HEAD") == K["commit"] and g("rev-parse", "HEAD^") == K["upstream_pin"], f"{K['commit'][:12]} on {K['upstream_pin'][:12]}")
+test("commit author is Dan Hawkley, with Claude credited", f"{g('log', '-1', '--format=%an <%ae>')}" == K["author"] and f"Co-Authored-By: {K['co_author']}" in g("log", "-1", "--format=%B") and "AI assistance: Claude" in g("log", "-1", "--format=%B"), g("log", "-1", "--format=%an <%ae>"))
 ch = dict(reversed(l.split("\t")) for l in g("diff", "--name-status", "--no-renames", "HEAD^", "HEAD").splitlines()); test("candidate touches only the registered files", ch == K["changes"], ch)
 test("existing proof files are byte-identical", all(g("rev-parse", f"HEAD:lean/{f}") == g("rev-parse", f"HEAD^:lean/{f}") != "" for f in ("XorBoundaryProof.lean", "WerracleProofV3.lean", "lean-toolchain", ".gitattributes")))
 F = C / "lean/PublishedCircuitUnitarity.lean"; test("contributed file matches its registered hash", sha(F) == K["file_sha256"])
+H = F.read_text().split("-/")[0]; test("file header states licence, AI assistance, even scope and normalization", all(x in H for x in ("SPDX-License-Identifier: CC-BY-4.0", "Dan Hawkley", "AI assistance", "even number of qubits n = 2m", "NORMALIZATION.", "ASSUMPTIONS.", "The register size is even")))
 
 # ---- Lean: compile, audit, export, replay
 L = dict(ENV, LEAN_PATH=f"{M}:{ex}", PATH=f"{lean.parent}:{ENV['PATH']}"); shutil.copy(F, M); [shutil.copy(HERE / f"lean/{x}.lean", M) for x in ("Bridge", "Refutations")]; STD = {"propext", "Classical.choice", "Quot.sound"}
@@ -122,6 +124,21 @@ p = sh("ci-steps", [py, "-c", code, C / ".github/workflows/lean4-verify.yml"]); 
 for i, (nm, run, wd) in enumerate(steps):
     if "elan" in run: record(f"upstream CI: {nm}", "NOTE", "replaced by the pinned Lean 4.21.0 binaries"); continue
     test(f"upstream CI: {nm}", sh(f"ci-{i}", ["bash", "-e", "-c", run], cwd=C / wd, env=L).returncode == 0)
+# the pull-request checklist, on the base and on the candidate
+def checklist(d, tag):
+    out = {}
+    for n, c in (("pytest tests/", ["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests/"]), ("src.fractal_neuron", ["-m", "src.fractal_neuron"]), ("src.fractal_neuron, second run", ["-m", "src.fractal_neuron"]), ("src.xor_composite_network", ["-m", "src.xor_composite_network"]),
+                 ("CI flake8", ["-m", "flake8", "src/", "--count", "--select=E9,F63,F7,F82"]), ("CI unittest", ["-m", "unittest", "discover", "tests", "-v"])):
+        p = sh(f"checklist-{tag}-{len(out)}", [py, "-B", *c], cwd=d, env=dict(ENV, MPLBACKEND="Agg")); out[n] = (p.returncode, p.text.replace(str(d), "."))
+    return out
+Bd = W / "base"; sh("base-worktree", ["git", "-C", C, "worktree", "add", "-q", "--detach", Bd, "HEAD^"]); base, cand = checklist(Bd, "base"), checklist(C, "candidate"); XOR = "XOR Kapısı %100"
+test("PR checklist: pytest passes", cand["pytest tests/"][0] == 0 and " passed" in cand["pytest tests/"][1] and "failed" not in cand["pytest tests/"][1], cand["pytest tests/"][1].strip().splitlines()[-1:])
+test("PR checklist: core synthesis exits 0 and solves NAND and NOR", cand["src.fractal_neuron"][0] == 0 and all(f"{x} Kapısı %100" in cand["src.fractal_neuron"][1] for x in ("NAND", "NOR")))
+record("core synthesis XOR search", "NOTE", f"solution reported: base {XOR in base['src.fractal_neuron'][1]}, candidate {XOR in cand['src.fractal_neuron'][1]}")
+test("PR checklist: core synthesis output equals the base, and repeats", cand["src.fractal_neuron"] == base["src.fractal_neuron"] == cand["src.fractal_neuron, second run"])
+test("PR checklist: XOR composite network solves XOR, same as the base", cand["src.xor_composite_network"] == base["src.xor_composite_network"] and cand["src.xor_composite_network"][0] == 0 and cand["src.xor_composite_network"][1].count("[BAŞARILI]") == 4)
+test("PR checklist: src/ and tests/ are byte-identical to the base", all(g("rev-parse", f"HEAD:{x}") == g("rev-parse", f"HEAD^:{x}") != "" for x in ("src", "tests")))
+test("upstream general CI: flake8 and unittest", cand["CI flake8"][0] == 0 and cand["CI unittest"][0] == 0)
 def nanoda(name, f):
     c = W / f"{name}.nanoda.json"; c.write_text(json.dumps({"export_file_path": str(f), "use_stdin": False, "num_threads": 2, "stack_size_bytes": 1 << 29, "permitted_axioms": sorted(STD), "unpermitted_axiom_hard_error": True, "nat_extension": True, "string_extension": True, "print_success_message": True})); p = sh(f"nanoda-{name}", [kern["nanoda"], c])
     m = re.search(r"Checked (\d+) declarations with no typechecker errors", p.text); return p.returncode == 0 and m is not None, int(m[1]) if m else 0, p.text

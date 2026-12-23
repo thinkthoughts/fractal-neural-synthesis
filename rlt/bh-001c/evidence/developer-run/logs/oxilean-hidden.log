@@ -1,4 +1,0 @@
-$ /home/claude/runc/work/oxilean-verify --limits corpus --quiet --no-color --json-full --json /home/claude/runc/work/hidden.oxi.json /home/claude/runc/work/hidden.ndjson
-9 verified · 0 unsupported · 0 rejected
-
-exit 0; 0.0 s

@@ -1,4 +1,0 @@
-$ /home/claude/runc/work/lean-4.21.0-linux/bin/lean --run /home/claude/clean_e/rlt/bh-001c/lean/RoundTrip.lean PublishedCircuitUnitarity /home/claude/runc/work/PublishedCircuitUnitarity.ndjson
-compared 1839 constants, 0 mismatches, axioms #[propext, Quot.sound]
-
-exit 0; 5.6 s

@@ -1,6 +1,0 @@
-$ /home/claude/runc/work/nanoda_bin /home/claude/runc/work/hidden.nanoda.json
-Error: export file declares unpermitted axiom "Controls.hidden"
-
-run with `-h` or `--help` for help
-
-exit 1; 0.0 s

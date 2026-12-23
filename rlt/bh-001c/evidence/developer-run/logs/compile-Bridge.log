@@ -1,6 +1,0 @@
-$ /home/claude/runc/work/lean-4.21.0-linux/bin/lean -o /home/claude/runc/work/mod/Bridge.olean /home/claude/runc/work/mod/Bridge.lean
-'Bridge.gate_is_published' does not depend on any axioms
-'Bridge.D_is_published' does not depend on any axioms
-'Bridge.rotation_is_published' does not depend on any axioms
-
-exit 0; 0.3 s

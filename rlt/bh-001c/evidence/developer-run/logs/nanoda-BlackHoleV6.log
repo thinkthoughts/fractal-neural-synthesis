@@ -1,6 +1,0 @@
-$ /home/claude/runc/work/nanoda_bin /home/claude/runc/work/BlackHoleV6.nanoda.json
-Checked 1955 declarations with no typechecker errors, 1 pretty printer errors: [
-    "Unable to print axioms",
-]
-
-exit 0; 2.7 s

@@ -1,7 +1,0 @@
-$ bash -e -c sha256sum -c SHA256SUMS.txt
-
-XorBoundaryProof.lean: OK
-WerracleProofV3.lean: OK
-PublishedCircuitUnitarity.lean: OK
-
-exit 0; 0.0 s

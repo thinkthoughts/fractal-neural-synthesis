@@ -1,6 +1,0 @@
-$ /home/claude/runc/work/nanoda_bin /home/claude/runc/work/empty.nanoda.json
-Checked 0 declarations with no typechecker errors, 1 pretty printer errors: [
-    "Unable to print axioms",
-]
-
-exit 0; 0.0 s

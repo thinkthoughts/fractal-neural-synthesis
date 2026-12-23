@@ -1,3 +1,0 @@
-$ git -C /home/claude/runc/work/lean4export remote add origin https://github.com/leanprover/lean4export
-
-exit 0; 0.0 s

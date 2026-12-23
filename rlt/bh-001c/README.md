@@ -4,11 +4,15 @@
 
 | Item | Where |
 |---|---|
-| Pull-request candidate | branch [`rlt-bh-001c`](https://github.com/thinkthoughts/fractal-neural-synthesis/tree/rlt-bh-001c), commit `b79c1e11e77a5838d619415e03a1fba0580f44a6` |
+| Pull-request candidate | branch [`rlt-bh-001c`](https://github.com/thinkthoughts/fractal-neural-synthesis/tree/rlt-bh-001c), commit `63f5a2454754d63133f625e85ca04848645ec16f` |
+| Author and licence | Dan Hawkley (`thinkthoughts`), AI assistance by Claude credited, CC-BY-4.0 |
 | Upstream pin | `pCwOrM/fractal-neural-synthesis` master at `2a93fe5e2dc071697514998f0df4abe8d5d9f402` |
 | Author response, acknowledged against implemented | [AUTHOR-RECONCILIATION.md](AUTHOR-RECONCILIATION.md) |
 | PR title and description | [PR-DRAFT.md](PR-DRAFT.md) |
 | Next research, proposed only | [PROPOSED-001D.md](PROPOSED-001D.md) |
+
+This revision replaces candidate `b79c1e1` and evidence `81cd6cd`. Only the commit author and message changed; the file tree is identical.
+The runner now also tests the PR checklist.
 
 The candidate holds only the contribution. All RLT evidence is on this separate branch.
 
@@ -32,12 +36,14 @@ proof was rewritten without `grind`, which prints a warning in 4.21.0. The rewri
 Preserving all inner products up to S > 0 makes C/√S unitary, because the space is finite-dimensional. That last step is standard and is
 stated in the file header, outside the formal theorem.
 
+**Scope:** even register sizes n = 2m and exact arithmetic. The identity holds for all integer generators; S > 0 needs every q ≠ 0.
+
 ## Evidence
 
 - `lean/Bridge.lean` proves that the gate and rotation definitions equal those in `BlackHoleV6.lean`.
 - `lean/Refutations.lean` proves wrong versions false: scale 1 or 4 for R, D for D², added scales, a missing gate factor, one qubit used twice.
 - `scripts/evaluate.py` runs the Lean circuit exactly on published seed 0 at n = 10, depth 16, and compares all amplitudes with the simulation.
-- `accept.py` also replays upstream's CI steps, checks the axioms, replays every export in Nanoda and OxiLean, and compares each export with Lean's own terms.
+- `accept.py` also runs every tested PR checklist item on base and candidate, replays upstream's Lean CI steps, checks the axioms, replays every export in Nanoda and OxiLean, and compares each export with Lean's own terms.
 
 ## Independent acceptance
 
@@ -51,6 +57,3 @@ python3 rlt/bh-001c/accept.py --out ~/bh-001c-run
 
 Accept on `RLT-BH-001C ACCEPTANCE PASS` with exit 0. Exit 1 means a check disagreed. Exit 3 means a step could not run. To reuse existing
 kernels, add `--nanoda PATH/nanoda_bin --oxilean PATH/oxilean-verify`. The runner fetches the candidate by its commit hash.
-
-The developer run (`evidence/developer-run/`, code at `ddd9519`) came from a fresh GitHub clone and passed 62/62 in under 7 minutes on two cores,
-with a disk peak of 1.7 GiB in the output folder. Cargo's own download cache is extra.

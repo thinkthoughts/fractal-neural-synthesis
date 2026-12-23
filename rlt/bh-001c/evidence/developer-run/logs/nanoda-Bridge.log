@@ -1,6 +1,0 @@
-$ /home/claude/runc/work/nanoda_bin /home/claude/runc/work/Bridge.nanoda.json
-Checked 252 declarations with no typechecker errors, 1 pretty printer errors: [
-    "Unable to print axioms",
-]
-
-exit 0; 0.0 s

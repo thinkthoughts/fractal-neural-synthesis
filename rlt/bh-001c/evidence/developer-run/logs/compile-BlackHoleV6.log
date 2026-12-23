@@ -1,3 +1,0 @@
-$ /home/claude/runc/work/lean-4.21.0-linux/bin/lean -o /home/claude/runc/work/mod/BlackHoleV6.olean /home/claude/runc/work/mod/BlackHoleV6.lean
-
-exit 0; 13.2 s

@@ -1,3 +1,0 @@
-$ git -C /home/claude/runc/work/nanoda checkout -q FETCH_HEAD
-
-exit 0; 0.0 s

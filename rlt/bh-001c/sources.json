@@ -1,9 +1,9 @@
 {
- "schema": "rlt-bh-001c-sources/1",
+ "schema": "rlt-bh-001c-sources/2",
  "candidate": {
   "url": "https://github.com/thinkthoughts/fractal-neural-synthesis",
   "branch": "rlt-bh-001c",
-  "commit": "b79c1e11e77a5838d619415e03a1fba0580f44a6",
+  "commit": "63f5a2454754d63133f625e85ca04848645ec16f",
   "upstream": "https://github.com/pCwOrM/fractal-neural-synthesis",
   "upstream_branch": "master",
   "upstream_pin": "2a93fe5e2dc071697514998f0df4abe8d5d9f402",
@@ -14,6 +14,14 @@
    "lean/README.md": "M",
    "lean/SHA256SUMS.txt": "M",
    "lean/THEOREM_INVENTORY.json": "M"
+  },
+  "author": "Dan Hawkley <113205256+thinkthoughts@users.noreply.github.com>",
+  "co_author": "Claude <noreply@anthropic.com>",
+  "file_licence": "CC-BY-4.0 (confirmed by Dan Hawkley, 2026-12-23)",
+  "supersedes": {
+   "commit": "b79c1e11e77a5838d619415e03a1fba0580f44a6",
+   "evidence": "81cd6cd80a5f56c587361e8270bb1275de2c5b3d",
+   "difference": "commit author and message only; the file tree is identical"
   }
  },
  "supplementary": {
