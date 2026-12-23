@@ -1,0 +1,82 @@
+{
+ "ybe_exact_integer_abs_sum": {
+  "R_int": 0,
+  "CNOT": 12,
+  "SWAP": 0,
+  "CZ": 4,
+  "R_int_one_sign_flipped": 24
+ },
+ "RtR_exact_equals_2I": true,
+ "ybe_float_frobenius": {
+  "R": 1.3007071811330756e-16,
+  "CNOT": 3.4641016151377544,
+  "CZ": 2.8284271247461903,
+  "SWAP": 0.0,
+  "ISWAP": 0.0,
+  "dressed": 3.8147678111548315
+ },
+ "ybe_theta_family_max_dev_from_closed_form": 4.440892098500626e-16,
+ "R_equals_exp_i_pi4_YX_err": 2.220446049250313e-16,
+ "clifford_action": {
+  "R": {
+   "XI": "+ZX",
+   "ZI": "-XX",
+   "IX": "+IX",
+   "IZ": "+YY"
+  },
+  "CNOT": {
+   "XI": "+XX",
+   "ZI": "+ZI",
+   "IX": "+IX",
+   "IZ": "+ZZ"
+  },
+  "control_T_gate_dressed_R": {
+   "XI": "+ZX",
+   "ZI": null,
+   "IX": "+IX",
+   "IZ": null
+  }
+ },
+ "makhlin_invariants_G1re_G1im_G2": {
+  "R": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "CNOT": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "CZ": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "dressed": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "ISWAP": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "SWAP": [
+   -1.0,
+   0.0,
+   -3.0
+  ]
+ },
+ "local_equivalence_identity_max_abs_err": 0.0,
+ "yb_as_cnot_circuit": {
+  "min_overlap": 0.9999999999999764,
+  "max_state_diff_up_to_phase": 8.368490162674559e-16,
+  "max_entropy_diff_nats": 3.6415315207705135e-14
+ },
+ "control_plain_cnot_overlap_max": 0.06041579616893379,
+ "two_qubit_gates": 80,
+ "adjacent_R_sites_upstream_circuit": 0,
+ "adjacent_R_sites_control_without_locals": 75
+}

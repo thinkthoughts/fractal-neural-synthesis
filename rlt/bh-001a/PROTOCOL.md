@@ -39,3 +39,22 @@ the order. The authors' own 16-seed result was therefore already known.
   agreement does not change at the point where YBE holds, YBE is not the cause.
 - A7 Pure braids. Where YBE does apply (no local layers), does the circuit still
   reproduce the Page curve?
+
+## Amendment 1 (exploratory, written after the A1–A6 results)
+
+Correction: iSWAP satisfies the YBE exactly (residual 0). The table above says "no".
+The original line is left in place. iSWAP is therefore a YBE-satisfying gate from a
+different entangling class, and dressed is the arm that isolates the YBE.
+
+Trigger: at depths 1–12 yb leads cnot by up to about 0.15 nats, although both reach
+99% of Page at the same depth. This could be a real YBE effect, so it is tested here.
+
+Note: exp(iπ/4 P⊗Q) for Paulis P, Q satisfies the YBE exactly when P ≠ Q.
+
+- B1 All nine Pauli axes P⊗Q, upstream Cayley locals, half-cut entropy at depth 4.
+- B2 200 random dressings (u⊗v)R, none satisfying the YBE. YBE EXPLAINS THE LEAD only
+  if R ranks above at least 95% of them.
+- B3 The same comparison with exactly Haar locals from the same 32-byte seed. If the lead is a
+  property of the gate it stays. If it comes from the biased Cayley sampling it goes.
+- B4 iSWAP against 50 random dressings of iSWAP, same criterion as B2.
+- A7 as registered: random braid words and the R brickwork without local layers.
