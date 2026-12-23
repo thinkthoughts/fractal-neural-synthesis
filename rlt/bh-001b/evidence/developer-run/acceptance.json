@@ -1,0 +1,266 @@
+{
+ "verdict": "PASS",
+ "commit": "4adbf066922dda1be7ef129f5c39866ae5967d0a",
+ "utc": "2026-12-23T03:41:19Z",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "peak_child_rss_mb": 2615,
+ "peak_output_disk_mib": 1805,
+ "checks": [
+  {
+   "check": "resources",
+   "status": "PASS",
+   "detail": "50.8 GiB free"
+  },
+  {
+   "check": "001B seal",
+   "status": "PASS",
+   "detail": "all files match"
+  },
+  {
+   "check": "001A folder unchanged",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "A5 rule separates four synthetic outcomes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "001A A5 check accepted an undecided case (defect K3 reproduced)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "sealed 001A data under the corrected A5 rule",
+   "status": "PASS",
+   "detail": "{0.01: 'NO ADVANTAGE', 0.03: 'NO ADVANTAGE', 0.1: 'NO ADVANTAGE'}"
+  },
+  {
+   "check": "kernel binaries",
+   "status": "NOTE",
+   "detail": "{'nanoda': '54afb7ec7eba8d91e7c0d3068175079bacdd9ec91911acc741f8471cceac998b', 'oxilean': '3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f'}"
+  },
+  {
+   "check": "Lean toolchain hash",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Lean version",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Paper 7 archive hash",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "ported exporter compiles",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "BlackHoleV6 compiles",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "BlackHoleV6: axioms equal the registered set for all 20 theorems",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "BlackHoleV6: export declares only standard axioms",
+   "status": "PASS",
+   "detail": "['propext', 'Quot.sound', 'Classical.choice']"
+  },
+  {
+   "check": "BlackHoleV6: export equals Lean's own terms",
+   "status": "PASS",
+   "detail": "['compared 1955 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]']"
+  },
+  {
+   "check": "BlackHoleV6: export contains every registered theorem",
+   "status": "PASS",
+   "detail": "945 theorems, 1955 declarations"
+  },
+  {
+   "check": "BlackHoleV6: Nanoda accepts every exported declaration",
+   "status": "PASS",
+   "detail": "1955 of 1955 declarations"
+  },
+  {
+   "check": "BlackHoleV6: OxiLean accepts, every theorem listed",
+   "status": "PASS",
+   "detail": "{'verified': 1770, 'unsupported': 0, 'rejected': 0}"
+  },
+  {
+   "check": "RltBh001a compiles",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "RltBh001a: axioms equal the registered set for all 8 theorems",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "RltBh001a: export declares only standard axioms",
+   "status": "PASS",
+   "detail": "['propext', 'Quot.sound', 'Classical.choice']"
+  },
+  {
+   "check": "RltBh001a: export equals Lean's own terms",
+   "status": "PASS",
+   "detail": "['compared 2411 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]']"
+  },
+  {
+   "check": "RltBh001a: export contains every registered theorem",
+   "status": "PASS",
+   "detail": "1081 theorems, 2411 declarations"
+  },
+  {
+   "check": "RltBh001a: Nanoda accepts every exported declaration",
+   "status": "PASS",
+   "detail": "2411 of 2411 declarations"
+  },
+  {
+   "check": "RltBh001a: OxiLean accepts, every theorem listed",
+   "status": "PASS",
+   "detail": "{'verified': 2140, 'unsupported': 0, 'rejected': 0}"
+  },
+  {
+   "check": "RltBh001b compiles",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "RltBh001b: axioms equal the registered set for all 54 theorems",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "RltBh001b: export declares only standard axioms",
+   "status": "PASS",
+   "detail": "['propext', 'Quot.sound', 'Classical.choice']"
+  },
+  {
+   "check": "RltBh001b: export equals Lean's own terms",
+   "status": "PASS",
+   "detail": "['compared 2651 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]']"
+  },
+  {
+   "check": "RltBh001b: export contains every registered theorem",
+   "status": "PASS",
+   "detail": "1221 theorems, 2651 declarations"
+  },
+  {
+   "check": "RltBh001b: Nanoda accepts every exported declaration",
+   "status": "PASS",
+   "detail": "2651 of 2651 declarations"
+  },
+  {
+   "check": "RltBh001b: OxiLean accepts, every theorem listed",
+   "status": "PASS",
+   "detail": "{'verified': 2368, 'unsupported': 0, 'rejected': 0}"
+  },
+  {
+   "check": "axiom audit rejects 6 bad theorems and accepts the honest one",
+   "status": "PASS",
+   "detail": "{'Controls.uses_hidden': True, 'Controls.uses_lookalike_namespace': True, 'Controls.uses_lookalike_suffix': True, 'Controls.uses_sorry': True, 'Controls.uses_native': True, 'Controls.uses_allowed_but_unregistered': True, 'Controls.honest': False}"
+  },
+  {
+   "check": "001A audit accepted unknown axioms (defect K1 reproduced)",
+   "status": "PASS",
+   "detail": "['Controls.uses_hidden', 'Controls.uses_lookalike_namespace', 'Controls.uses_lookalike_suffix']"
+  },
+  {
+   "check": "axiom audit rejects a missing theorem",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: Nanoda rejects a swapped statement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: OxiLean rejects exactly one declaration",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: round trip detects the swap",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control export written",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: export scan finds the hidden axiom",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: Nanoda refuses the hidden axiom",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "OxiLean on the hidden-axiom export",
+   "status": "NOTE",
+   "detail": "exit 0, {'verified': 9, 'unsupported': 0, 'rejected': 0, 'wall_ms': 1}: plain replay checks proofs and leaves axiom policy to the audit"
+  },
+  {
+   "check": "control: an empty export passes Nanoda and is rejected by the declaration count",
+   "status": "PASS",
+   "detail": "Nanoda ok=True, 0 declarations"
+  },
+  {
+   "check": "control: Lean rejects a mutant (wrong scalar in the local equivalence)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: Lean rejects a mutant (wrong gate scale)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: Lean rejects a mutant (wrong braid criterion)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Lean circuit equals the simulated circuit (n = 4, published seed 0)",
+   "status": "PASS",
+   "detail": "16 amplitudes, max difference 1.86e-16, exact norm identity True"
+  },
+  {
+   "check": "B3 study runs",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "B3 verdicts equal the sealed ones",
+   "status": "PASS",
+   "detail": "{'H1': 'CONFIRMED', 'H1c': 'VALID', 'H2': 'YBE ADDS NOTHING', 'H3': 'NOT NEEDED', 'H4': 'KAPPA IS THE PREDICTOR', 'H5': 'NOT ESTABLISHED', 'H6': {'8': 'SLOWER', '10': 'INCONCLUSIVE', '12': 'FASTER'}, 'H7': 'AS PREDICTED', 'H8': 'SUPPORTED'}"
+  },
+  {
+   "check": "B3 numbers equal the sealed ones to 1e-6",
+   "status": "PASS",
+   "detail": "[1.7763568394002505e-15, '.H1_H2.14.haar.values.A[11]']"
+  },
+  {
+   "check": "C kernel equals the 001A numpy code",
+   "status": "PASS",
+   "detail": "1.2811203920631842e-16"
+  }
+ ]
+}

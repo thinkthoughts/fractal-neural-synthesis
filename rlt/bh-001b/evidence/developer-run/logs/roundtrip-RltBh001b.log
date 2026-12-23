@@ -1,0 +1,4 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean --run /home/claude/clean_c/rlt/bh-001b/lean/RoundTrip.lean RltBh001b /home/claude/runb2/work/RltBh001b.ndjson
+compared 2651 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]
+
+exit 0; 6.3 s

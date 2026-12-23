@@ -30,5 +30,8 @@ Accept on `RLT-BH-001B ACCEPTANCE PASS` with exit 0. Exit 1 means a check disagr
 To reuse kernels you have already built, add `--nanoda PATH/nanoda_bin --oxilean PATH/oxilean-verify`. `--nanoda` needs the
 native `nanoda_bin`, not the per-declaration harness.
 
+The developer run (`evidence/developer-run/`, code at `4adbf06`) passed 49/49 in under 10 minutes on two cores, with peaks of 1.8 GiB
+of disk in the output folder and 2.6 GB of RAM. Cargo's own download cache is extra.
+
 The runner downloads only the parts of Lean it uses and deletes each build after use. Keep `acceptance.json`, `SHA256SUMS`,
 `logs/` and `results/`; `work/` can be deleted. A PASS confirms that the evidence reproduces, including the H5 rule that was missed.

@@ -1,0 +1,52 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean /home/claude/runb2/work/mutant2.lean
+/home/claude/runb2/work/mutant2.lean:77:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:77:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:79:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:79:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:81:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:81:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:83:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:83:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:89:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:89:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:159:65: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:159:65: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:162:72: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:162:72: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:175:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:175:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:204:44: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:204:44: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.X P.X) ↔ P.X = P.X
+is false
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.X P.Y) ↔ P.X = P.Y
+is false
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.X P.Z) ↔ P.X = P.Z
+is false
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.Y P.X) ↔ P.Y = P.X
+is false
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.Y P.Y) ↔ P.Y = P.Y
+is false
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.Y P.Z) ↔ P.Y = P.Z
+is false
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.Z P.X) ↔ P.Z = P.X
+is false
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.Z P.Y) ↔ P.Z = P.Y
+is false
+/home/claude/runb2/work/mutant2.lean:342:90: error: tactic 'decide' proved that the proposition
+  YBE (rot 1 1 P.Z P.Z) ↔ P.Z = P.Z
+is false
+
+exit 1; 40.0 s

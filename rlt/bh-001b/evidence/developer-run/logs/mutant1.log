@@ -1,0 +1,37 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean /home/claude/runb2/work/mutant1.lean
+/home/claude/runb2/work/mutant1.lean:77:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:77:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:79:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:79:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:81:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:81:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:83:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:83:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:89:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:89:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:159:65: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:159:65: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:162:72: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:162:72: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:175:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:175:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:204:44: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:204:44: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant1.lean:287:49: error: tactic 'decide' proved that the proposition
+  ∀ (s s' t t' : Bool),
+    (sB fun r => sB fun r' => gmul (conj (Rm r r' s s')) (Rm r r' t t')) = if s = t ∧ s' = t' then int 3 else (0, 0)
+is false
+/home/claude/runb2/work/mutant1.lean:297:58: error: Application type mismatch: In the application
+  ⟨p.property, Rm_unit⟩
+the argument
+  Rm_unit
+has type
+  Unit4 3 Rm : Prop
+but is expected to have type
+  Unit4 2 Rm : Prop
+
+exit 1; 47.3 s

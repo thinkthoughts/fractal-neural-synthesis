@@ -1,0 +1,5 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean --run /home/claude/clean_c/rlt/bh-001b/lean/RoundTrip.lean BlackHoleV6 /home/claude/runb2/work/tampered.ndjson
+MISMATCH BlackHoleV6.Horizon.discrete_div_curl_zero
+compared 1955 constants, 1 mismatches, axioms #[propext, Quot.sound, Classical.choice]
+
+exit 1; 4.4 s

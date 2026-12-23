@@ -1,0 +1,4 @@
+$ /home/claude/runb2/work/oxilean-verify --limits corpus --quiet --no-color --json-full --json /home/claude/runb2/work/tampered.oxi.json /home/claude/runb2/work/tampered.ndjson
+1769 verified · 0 unsupported · 1 rejected
+
+exit 1; 2.8 s

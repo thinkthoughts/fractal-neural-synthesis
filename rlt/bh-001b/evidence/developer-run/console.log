@@ -1,0 +1,53 @@
+PASS         resources  50.8 GiB free
+PASS         001B seal  all files match
+PASS         001A folder unchanged  
+PASS         A5 rule separates four synthetic outcomes  
+PASS         001A A5 check accepted an undecided case (defect K3 reproduced)  
+PASS         sealed 001A data under the corrected A5 rule  {0.01: 'NO ADVANTAGE', 0.03: 'NO ADVANTAGE', 0.1: 'NO ADVANTAGE'}
+NOTE         kernel binaries  {'nanoda': '54afb7ec7eba8d91e7c0d3068175079bacdd9ec91911acc741f8471cceac998b', 'oxilean': '3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f
+PASS         Lean toolchain hash  
+PASS         Lean version  
+PASS         Paper 7 archive hash  
+PASS         ported exporter compiles  
+PASS         BlackHoleV6 compiles  
+PASS         BlackHoleV6: axioms equal the registered set for all 20 theorems  
+PASS         BlackHoleV6: export declares only standard axioms  ['propext', 'Quot.sound', 'Classical.choice']
+PASS         BlackHoleV6: export equals Lean's own terms  ['compared 1955 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]']
+PASS         BlackHoleV6: export contains every registered theorem  945 theorems, 1955 declarations
+PASS         BlackHoleV6: Nanoda accepts every exported declaration  1955 of 1955 declarations
+PASS         BlackHoleV6: OxiLean accepts, every theorem listed  {'verified': 1770, 'unsupported': 0, 'rejected': 0}
+PASS         RltBh001a compiles  
+PASS         RltBh001a: axioms equal the registered set for all 8 theorems  
+PASS         RltBh001a: export declares only standard axioms  ['propext', 'Quot.sound', 'Classical.choice']
+PASS         RltBh001a: export equals Lean's own terms  ['compared 2411 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]']
+PASS         RltBh001a: export contains every registered theorem  1081 theorems, 2411 declarations
+PASS         RltBh001a: Nanoda accepts every exported declaration  2411 of 2411 declarations
+PASS         RltBh001a: OxiLean accepts, every theorem listed  {'verified': 2140, 'unsupported': 0, 'rejected': 0}
+PASS         RltBh001b compiles  
+PASS         RltBh001b: axioms equal the registered set for all 54 theorems  
+PASS         RltBh001b: export declares only standard axioms  ['propext', 'Quot.sound', 'Classical.choice']
+PASS         RltBh001b: export equals Lean's own terms  ['compared 2651 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]']
+PASS         RltBh001b: export contains every registered theorem  1221 theorems, 2651 declarations
+PASS         RltBh001b: Nanoda accepts every exported declaration  2651 of 2651 declarations
+PASS         RltBh001b: OxiLean accepts, every theorem listed  {'verified': 2368, 'unsupported': 0, 'rejected': 0}
+PASS         axiom audit rejects 6 bad theorems and accepts the honest one  {'Controls.uses_hidden': True, 'Controls.uses_lookalike_namespace': True, 'Controls.uses_lookalike_suffix': True, 'Controls.uses_sorry': True, 'Contro
+PASS         001A audit accepted unknown axioms (defect K1 reproduced)  ['Controls.uses_hidden', 'Controls.uses_lookalike_namespace', 'Controls.uses_lookalike_suffix']
+PASS         axiom audit rejects a missing theorem  
+PASS         control: Nanoda rejects a swapped statement  
+PASS         control: OxiLean rejects exactly one declaration  
+PASS         control: round trip detects the swap  
+PASS         control export written  
+PASS         control: export scan finds the hidden axiom  
+PASS         control: Nanoda refuses the hidden axiom  
+NOTE         OxiLean on the hidden-axiom export  exit 0, {'verified': 9, 'unsupported': 0, 'rejected': 0, 'wall_ms': 1}: plain replay checks proofs and leaves axiom policy to the audit
+PASS         control: an empty export passes Nanoda and is rejected by the declaration count  Nanoda ok=True, 0 declarations
+PASS         control: Lean rejects a mutant (wrong scalar in the local equivalence)  
+PASS         control: Lean rejects a mutant (wrong gate scale)  
+PASS         control: Lean rejects a mutant (wrong braid criterion)  
+PASS         Lean circuit equals the simulated circuit (n = 4, published seed 0)  16 amplitudes, max difference 1.86e-16, exact norm identity True
+PASS         B3 study runs  
+PASS         B3 verdicts equal the sealed ones  {'H1': 'CONFIRMED', 'H1c': 'VALID', 'H2': 'YBE ADDS NOTHING', 'H3': 'NOT NEEDED', 'H4': 'KAPPA IS THE PREDICTOR', 'H5': 'NOT ESTABLISHED', 'H6': {'8':
+PASS         B3 numbers equal the sealed ones to 1e-6  [1.7763568394002505e-15, '.H1_H2.14.haar.values.A[11]']
+PASS         C kernel equals the 001A numpy code  1.2811203920631842e-16
+
+RLT-BH-001B ACCEPTANCE PASS: 49/49 checks, peak disk 1.8 GiB, evidence in /home/claude/runb2

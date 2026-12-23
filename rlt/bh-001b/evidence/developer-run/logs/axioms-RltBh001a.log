@@ -1,0 +1,11 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean /home/claude/runb2/work/RltBh001aAxioms.lean
+'RltBh001a.R_ybe' does not depend on any axioms
+'RltBh001a.CNOT_not_ybe' does not depend on any axioms
+'RltBh001a.R_is_pauli_rotation' does not depend on any axioms
+'RltBh001a.R_is_clifford' does not depend on any axioms
+'RltBh001a.R_locally_equivalent_CNOT' does not depend on any axioms
+'RltBh001a.rot_unitary' does not depend on any axioms
+'RltBh001a.mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001a.composed_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit 0; 0.4 s

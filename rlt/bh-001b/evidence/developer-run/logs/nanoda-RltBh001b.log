@@ -1,0 +1,6 @@
+$ /home/claude/runb2/work/nanoda_bin /home/claude/runb2/work/RltBh001b.nanoda.json
+Checked 2651 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+
+exit 0; 10.7 s

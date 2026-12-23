@@ -1,0 +1,3 @@
+$ /home/claude/runb2/work/venv/bin/python -m pip install -q --no-cache-dir numpy>=2,<3 scipy zstandard
+
+exit 0; 2.8 s

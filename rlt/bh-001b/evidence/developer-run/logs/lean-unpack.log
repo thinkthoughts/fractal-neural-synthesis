@@ -1,0 +1,11 @@
+$ /home/claude/runb2/work/venv/bin/python -c import zstandard,tarfile,sys
+skip=('.a','.ilean')
+with open(sys.argv[1],'rb') as f:
+ t=tarfile.open(fileobj=zstandard.ZstdDecompressor().stream_reader(f),mode='r|')
+ for m in t:
+  p=m.name.split('/',1)[-1]
+  if p=='bin/lean' or (p.startswith('lib/lean/') and not p.endswith(skip)): t.extract(m,sys.argv[2])
+ /home/claude/runb2/work/lean.tar.zst /home/claude/runb2/work
+<string>:7: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+
+exit 0; 5.1 s

@@ -1,0 +1,57 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean /home/claude/runb2/work/RltBh001bAxioms.lean
+'RltBh001b.upd_same' depends on axioms: [propext]
+'RltBh001b.upd_other' depends on axioms: [propext]
+'RltBh001b.upd_upd' depends on axioms: [Quot.sound]
+'RltBh001b.upd_self' depends on axioms: [propext, Quot.sound]
+'RltBh001b.upd_comm' depends on axioms: [propext, Quot.sound]
+'RltBh001b.upd_left' depends on axioms: [propext]
+'RltBh001b.upd3' depends on axioms: [propext, Quot.sound]
+'RltBh001b.gadd_comm' depends on axioms: [propext]
+'RltBh001b.gadd4' depends on axioms: [propext, Quot.sound]
+'RltBh001b.gmul_gadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.gadd_gmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.gmul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.gmul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.gmul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.conj_gadd' depends on axioms: [propext, Quot.sound]
+'RltBh001b.conj_gmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.conj_conj' depends on axioms: [propext]
+'RltBh001b.sB_congr' depends on axioms: [propext]
+'RltBh001b.sB_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.mul_sB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.conj_sB' depends on axioms: [propext, Quot.sound]
+'RltBh001b.sB_comm' depends on axioms: [propext, Quot.sound]
+'RltBh001b.sumR_congr' depends on axioms: [propext, Quot.sound]
+'RltBh001b.sumR_add' depends on axioms: [propext, Quot.sound]
+'RltBh001b.sumR_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.sumR_sB' depends on axioms: [propext, Quot.sound]
+'RltBh001b.upd_cons_zero' depends on axioms: [propext, Quot.sound]
+'RltBh001b.upd_cons_succ' depends on axioms: [propext, Quot.sound]
+'RltBh001b.sum_swap' depends on axioms: [propext, Quot.sound]
+'RltBh001b.inner_ap1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.inner_ap2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.ap1_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.ap2_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.inner_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.Gate.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.circuit_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.run_append' depends on axioms: [propext]
+'RltBh001b.app_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.run_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.dressed_eq_R' depends on axioms: [propext, Quot.sound]
+'RltBh001b.circuit_local_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.Gen.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.Rm_unit' does not depend on any axioms
+'RltBh001b.CNOTm_unit' does not depend on any axioms
+'RltBh001b.published_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.bonds_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001b.R_eq_rot' does not depend on any axioms
+'RltBh001b.pauli_ybe_iff' does not depend on any axioms
+'RltBh001b.pauli_anti_iff' does not depend on any axioms
+'RltBh001b.bare_CNOT_not_ybe' does not depend on any axioms
+'RltBh001b.CNOT_is_dressed_ZX' does not depend on any axioms
+'RltBh001b.local_equivalence_not_ybe_preserving' does not depend on any axioms
+'RltBh001b.anticommuting_without_ybe' does not depend on any axioms
+'RltBh001b.ybe_without_anticommuting' does not depend on any axioms
+
+exit 0; 1.5 s

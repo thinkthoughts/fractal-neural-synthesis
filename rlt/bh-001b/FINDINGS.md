@@ -54,6 +54,9 @@ noise near zero.
 
 The paper's CNOT control is therefore a strong one. A CZ control would have made R look far better, for a reason unrelated to the YBE.
 
+**A5.** On 2,048 fresh paired seeds, R's infidelity is slightly higher than CNOT's at all three error sizes, by 0.2% to 0.5% of its value.
+The intervals exclude zero and lie well inside the 2% margin. This replaces the 001A wording (K4).
+
 ## B2. Whole-circuit theorems
 
 `lean/RltBh001b.lean` has 54 theorems for core Lean 4.21.0, with standard axioms only.

@@ -1,0 +1,3 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean --run /home/claude/runb2/work/lean4export/Main.lean RltBh001a -- RltBh001a.R_ybe RltBh001a.CNOT_not_ybe RltBh001a.R_is_pauli_rotation RltBh001a.R_is_clifford RltBh001a.R_locally_equivalent_CNOT RltBh001a.rot_unitary RltBh001a.mat_mul RltBh001a.composed_unitary
+
+exit 0; 4.9 s

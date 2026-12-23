@@ -1,0 +1,25 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean -o /home/claude/runb2/work/mod/RltBh001b.olean /home/claude/runb2/work/mod/RltBh001b.lean
+/home/claude/runb2/work/mod/RltBh001b.lean:77:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:77:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:79:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:79:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:81:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:81:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:83:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:83:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:89:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:89:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:159:65: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:159:65: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:162:72: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:162:72: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:175:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:175:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:204:44: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:204:44: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mod/RltBh001b.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+
+exit 0; 55.7 s

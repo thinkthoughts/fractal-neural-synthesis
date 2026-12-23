@@ -1,0 +1,156 @@
+$ /home/claude/runb2/work/lean-4.21.0-linux/bin/lean /home/claude/runb2/work/mutant0.lean
+/home/claude/runb2/work/mutant0.lean:77:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:77:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:79:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:79:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:81:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:81:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:83:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:83:37: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:89:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:89:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:159:65: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:159:65: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:162:72: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:162:72: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:175:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:175:45: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:204:44: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:204:44: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:255:87: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d - e ≥ 1
+  d - f ≤ -1
+  a + c ≥ 1
+where
+ a := (ψ (upd (upd b i false) j false)).snd
+ c := (ψ (upd (upd b i true) j true)).snd
+ d := ↑↑j
+ e := ↑↑i
+ f := ↑n
+/home/claude/runb2/work/mutant0.lean:255:87: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d - e ≥ 1
+  d - f ≤ -1
+  a + c ≤ -1
+where
+ a := (ψ (upd (upd b i false) j false)).fst
+ c := (ψ (upd (upd b i true) j true)).fst
+ d := ↑↑j
+ e := ↑↑i
+ f := ↑n
+/home/claude/runb2/work/mutant0.lean:255:87: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d - e ≥ 1
+  d - f ≤ -1
+  a + c ≥ 1
+where
+ a := (ψ (upd (upd b i false) j true)).snd
+ c := (ψ (upd (upd b i true) j false)).snd
+ d := ↑↑j
+ e := ↑↑i
+ f := ↑n
+/home/claude/runb2/work/mutant0.lean:255:87: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d - e ≥ 1
+  d - f ≤ -1
+  a + c ≤ -1
+where
+ a := (ψ (upd (upd b i false) j true)).fst
+ c := (ψ (upd (upd b i true) j false)).fst
+ d := ↑↑j
+ e := ↑↑i
+ f := ↑n
+/home/claude/runb2/work/mutant0.lean:255:87: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d - e ≥ 1
+  d - f ≤ -1
+  a - c ≤ -1
+where
+ a := (ψ (upd (upd b i false) j true)).snd
+ c := (ψ (upd (upd b i true) j false)).snd
+ d := ↑↑j
+ e := ↑↑i
+ f := ↑n
+/home/claude/runb2/work/mutant0.lean:255:87: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d - e ≥ 1
+  d - f ≤ -1
+  a - c ≥ 1
+where
+ a := (ψ (upd (upd b i false) j true)).fst
+ c := (ψ (upd (upd b i true) j false)).fst
+ d := ↑↑j
+ e := ↑↑i
+ f := ↑n
+/home/claude/runb2/work/mutant0.lean:255:87: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d - e ≥ 1
+  d - f ≤ -1
+  a - c ≤ -1
+where
+ a := (ψ (upd (upd b i false) j false)).snd
+ c := (ψ (upd (upd b i true) j true)).snd
+ d := ↑↑j
+ e := ↑↑i
+ f := ↑n
+/home/claude/runb2/work/mutant0.lean:255:87: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d - e ≥ 1
+  d - f ≤ -1
+  a - c ≥ 1
+where
+ a := (ψ (upd (upd b i false) j false)).fst
+ c := (ψ (upd (upd b i true) j true)).fst
+ d := ↑↑j
+ e := ↑↑i
+ f := ↑n
+/home/claude/runb2/work/mutant0.lean:267:16: error: unsolved goals
+case cons.ent.h
+n : Nat
+S : List (Slot n)
+ih : ∀ (ψ : State n), run (fill dressedCNOT S) ψ = smul (gpow (2, 2) (entCount S)) (run (fill ybGate S) ψ)
+ψ : State n
+i j : Fin n
+h : i ≠ j
+b : Reg n
+⊢ gmul (2, -2) (gmul (gpow (2, 2) (entCount S)) (run (fill ybGate S) (run (ybGate i j) ψ) b)) =
+    gmul (2, 2) (gmul (gpow (2, 2) (entCount S)) (run (fill ybGate S) (run (ybGate i j) ψ) b))
+/home/claude/runb2/work/mutant0.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/runb2/work/mutant0.lean:286:81: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+
+exit 1; 46.7 s

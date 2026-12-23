@@ -1,0 +1,4 @@
+$ /home/claude/runb2/work/venv/bin/python -B /home/claude/clean_c/rlt/bh-001b/scripts/correspond.py /home/claude/runb2/work/lean-4.21.0-linux/bin/lean /home/claude/runb2/work/mod /home/claude/runb2/work/Correspond.lean
+16 amplitudes, max difference 1.86e-16, exact norm identity True
+
+exit 0; 0.6 s
