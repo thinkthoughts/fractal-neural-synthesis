@@ -1,0 +1,231 @@
+{
+ "schema": "rlt-bh-001a-sources/1",
+ "registered": "2026-12-22",
+ "paper": "Unitary Black Hole Page Curve Reconstruction via Dynamical Horizon Orbifolds, Dual GKP Stabilizers, Procedural Yang-Baxter Braiding, and Lean 4 Verification (Version 6.0)",
+ "repository": {
+  "fork": "https://github.com/thinkthoughts/fractal-neural-synthesis",
+  "upstream": "https://github.com/pCwOrM/fractal-neural-synthesis",
+  "commit": "03e6670fe41723e2d6b390f2d05762298cb5ec4c",
+  "note": "Fork master and upstream HEAD were identical on 2026-12-22. This commit changes documentation only. The v6 scripts, Lean source and manuscript are in the Zenodo release and absent from the repository, which carries the v3 package.",
+  "artifacts": [
+   {
+    "path": ".zenodo.json",
+    "git_blob": "83544eef7a338056760c71395216088cc07e2f2c",
+    "sha256": "b60d9d612d2f8386d921fe214326cf998eae8ad5387e4c93dc05af39cdb41141"
+   },
+   {
+    "path": "CITATION.cff",
+    "git_blob": "b9490952e35763417ac69bb5a10dddefcac15d7e",
+    "sha256": "100dabd1e1bd65ae2896ad572bac1e17521e6552f2e1d89c79caf18943a879bb"
+   },
+   {
+    "path": "LICENSE",
+    "git_blob": "8f338e82f96e7c155cf4370783967cffe10ac8c3",
+    "sha256": "37c8ac25ecf3011c974f4ff760d410abffb15bacac20e1fea62aabd83109be40"
+   },
+   {
+    "path": "README.md",
+    "git_blob": "576f17fd6834195d990235a64a4dbeaf251b93c7",
+    "sha256": "38b029978af8770353e3db1448cd873321972ed6c6ca112c984777199bb8ef40"
+   },
+   {
+    "path": "blackhole_v3_package/latex_source/blackhole_page_curve_simulation_chart.png",
+    "git_blob": "30b9535620d98effa312eb35057fc81541962358",
+    "sha256": "68c58ea9d11ef6051f8dc2647149a34efeb704a062175499ce2e7bc84637660a"
+   },
+   {
+    "path": "blackhole_v3_package/latex_source/fig1_horn_sphere_model.pdf",
+    "git_blob": "69f0ef10f8771ba8ca5c5d4440a075a6c2c3288f",
+    "sha256": "5cfeecb1b80be0eb68075dab116f33fa458674bbc9bb2e6815ceefa477362614"
+   },
+   {
+    "path": "blackhole_v3_package/latex_source/preprint.tex",
+    "git_blob": "0f3c67bfbb2ee2c38dab1cbfbfacef35d98a0778",
+    "sha256": "a82cbe3ca072f1e0b1d0b1f2ddbc3ebd0536c6c1f07d84e6033c8aec12cc025e"
+   },
+   {
+    "path": "blackhole_v3_package/latex_source/preprint_v3.tex",
+    "git_blob": "deea96d203b24eb55fccc6424aa6da2746172946",
+    "sha256": "4998227dd33e830c72426d5389552f8607e92681c8c76ea9d42654f090b9f0d9"
+   },
+   {
+    "path": "blackhole_v3_package/supplementary/BLACKHOLE_PAGE_CURVE_SIMULATION_REPORT.json",
+    "git_blob": "3150e260b7d1c7670e0225470892eab9388052bb",
+    "sha256": "c979a95842688ea9c671dbb1a1236bc32a463b300a7f21b9091bb870682b2564"
+   },
+   {
+    "path": "blackhole_v3_package/supplementary/V3_THEORETICAL_VERIFICATION_REPORT.json",
+    "git_blob": "9cba770815b0528704af56ba1530af852f3a3240",
+    "sha256": "c38cb0bf3c03775732825b1e53270a91634dce5bb946465fa58e426ce54c50e7"
+   },
+   {
+    "path": "blackhole_v3_package/supplementary/blackhole_page_curve_werr_report.md",
+    "git_blob": "de082c2183a9fdbb8a52232383f5af2f36dd8d86",
+    "sha256": "c82793690b5d40995578e2c2f1853c570bef8e0d717bcb1117703efb5755baab"
+   },
+   {
+    "path": "blackhole_v3_package/supplementary/run_console_log.txt",
+    "git_blob": "f4e5b84dec69db29e0565c81db7201834a3033c7",
+    "sha256": "0c22d459dc98f96fefe0cc0a2aae07d6dc9936897d23043450364bf0cbf3da6e"
+   },
+   {
+    "path": "blackhole_v3_package/supplementary/server_specification.md",
+    "git_blob": "374312325b34ceed57e32165a1e2cd6447ef2872",
+    "sha256": "37e00ee157dd2b52506a68ad3076f8bfc54c858b826a3ffe562fc7de07d779fa"
+   },
+   {
+    "path": "blackhole_v3_package/supplementary/simulate_blackhole_page_curve_40cores.py",
+    "git_blob": "4eb40c0725c55d63dee9a10f0b76956659a526dc",
+    "sha256": "1154be45f7f5435a38fb4ef1b77cbb37929718ff7b22cffd3f299a8e128731eb"
+   },
+   {
+    "path": "blackhole_v3_package/supplementary/verify_v3_gkp_and_kerr_scaling.py",
+    "git_blob": "27e8b7b12687bec3405d3f27814a298e31363fea",
+    "sha256": "46340e98eda599b14a647092c6ccc83e4036321320ec0369b5cdb42508fb75ff"
+   },
+   {
+    "path": "corpus.html",
+    "git_blob": "0f2d000724b4bcdd35a6464e33db0422bd6dfe30",
+    "sha256": "0babdbb37c02f661dcce61a9cfa7cbf0592bc0db3e2a14734796e9d3dca13252"
+   },
+   {
+    "path": "docs/BLACKHOLE_PAGE_CURVE_WORMHOLE_RESEARCH.md",
+    "git_blob": "33cceb1b905dd51d526f74b0dccd5ec67f983eea",
+    "sha256": "db9b326cb87bae503a9913cd2a954524acccf369ee1875a8688249233cdeb1d3"
+   },
+   {
+    "path": "docs/BLACKHOLE_PAGE_CURVE_WORMHOLE_RESEARCH_TR.md",
+    "git_blob": "2d86248b4f69cb90132abd7d0bc933fb94693293",
+    "sha256": "c5110dbf84fb4fefbe043815446135a48a818b730551c006e73824dfcd484e78"
+   },
+   {
+    "path": "docs/blackhole_page_curve_simulation_chart.png",
+    "git_blob": "30b9535620d98effa312eb35057fc81541962358",
+    "sha256": "68c58ea9d11ef6051f8dc2647149a34efeb704a062175499ce2e7bc84637660a"
+   }
+  ]
+ },
+ "zenodo": {
+  "record": 25433516,
+  "doi": "10.5281/zenodo.25433516",
+  "concept_doi": "10.5281/zenodo.22961999",
+  "version": "6.0",
+  "license": "CC-BY-4.0",
+  "files": [
+   {
+    "name": "latex_source_v6.zip",
+    "bytes": 1505000,
+    "md5_published": "290d1cbcc86a8806f5bbb57b2a3ccaa4",
+    "sha256": "a0d2b3bb33ed5b15375b9dce3edeb2735a8c4b641adb391957732a6dc0a6d847"
+   },
+   {
+    "name": "fig_v6_40core_and_dual_gkp.png",
+    "bytes": 607583,
+    "md5_published": "627d8772b16c45d0bba7ef4705d55793",
+    "sha256": "f47a432e26892ccfbba700e6421da2155dc39b4dc79889ce3401b1e32d1037b7"
+   },
+   {
+    "name": "supplementary_v6.zip",
+    "bytes": 44311,
+    "md5_published": "9c0f981b0958a21dff985fed82503990",
+    "sha256": "ec0a8512c436780dfac6da3513fca1ad8ab2d08665410e04e0de349fb21d548c"
+   },
+   {
+    "name": "Dagli_2026_Dynamical_Horizon_Orbifolds_Page_Curve_preprint_v6.pdf",
+    "bytes": 1770802,
+    "md5_published": "4922abb652b34776289e770b560a1d36",
+    "sha256": "b7bf57fa7cb7343f8f316d7fec744480f324130f5d7b019e7bb160621bfcfd0d"
+   },
+   {
+    "name": "fig_v6_yang_baxter_and_drift.png",
+    "bytes": 664573,
+    "md5_published": "408874cf02e66a6a7d49652cfed7e96f",
+    "sha256": "aa40abc70f0658d59a9af0eb4eb3df1ce45f992729a70b825d9dc5773aa4c798"
+   },
+   {
+    "name": "fig_v6_cauchy_and_qpo_falsifiability.png",
+    "bytes": 319330,
+    "md5_published": "698adb29208220bd3f7f2fc0f565cfa0",
+    "sha256": "4f2f328e0ce2f719844e5da0f84e0a93f6cab676c478dbd1c90581f3a2e26791"
+   }
+  ],
+  "archive_members": [
+   {
+    "path": "latex_source_v6.zip/fig_v6_40core_and_dual_gkp.png",
+    "bytes": 607583,
+    "sha256": "f47a432e26892ccfbba700e6421da2155dc39b4dc79889ce3401b1e32d1037b7"
+   },
+   {
+    "path": "latex_source_v6.zip/fig_v6_cauchy_and_qpo_falsifiability.png",
+    "bytes": 319330,
+    "sha256": "4f2f328e0ce2f719844e5da0f84e0a93f6cab676c478dbd1c90581f3a2e26791"
+   },
+   {
+    "path": "latex_source_v6.zip/fig_v6_yang_baxter_and_drift.png",
+    "bytes": 664573,
+    "sha256": "aa40abc70f0658d59a9af0eb4eb3df1ce45f992729a70b825d9dc5773aa4c798"
+   },
+   {
+    "path": "latex_source_v6.zip/preprint_v6.tex",
+    "bytes": 68415,
+    "sha256": "42d0065b4793989e380d2168e41923130850d976bca8e755d12a14729d91f4b4"
+   },
+   {
+    "path": "supplementary_v6.zip/data/BLACKHOLE_PAGE_CURVE_SIMULATION_REPORT.json",
+    "bytes": 4367,
+    "sha256": "c979a95842688ea9c671dbb1a1236bc32a463b300a7f21b9091bb870682b2564"
+   },
+   {
+    "path": "supplementary_v6.zip/data/V6_TELEMETRY_REPORT.json",
+    "bytes": 44808,
+    "sha256": "17073eba958ab5c51fc9659ab746aa71f2ae6469a6ece99f9cffe5a5b6a7a1ee"
+   },
+   {
+    "path": "supplementary_v6.zip/data/WERR_QUANTUM_PAGE_CURVE_SEAL_PUBLIC.json",
+    "bytes": 1230,
+    "sha256": "aaa4a06424ccd7d910ffd589aa4c9a945558ac12a2aa9cbe884609e3a8043164"
+   },
+   {
+    "path": "supplementary_v6.zip/lean4_v6/BlackHoleV6.lean",
+    "bytes": 43878,
+    "sha256": "42cbbccf0b480d4b0d7120152be63a4bf3c28440e90ad87fb3c0ae761531918a"
+   },
+   {
+    "path": "supplementary_v6.zip/lean4_v6/VerifyV6.lean",
+    "bytes": 1448,
+    "sha256": "0f44d3f0641b14379dc4ca1e1cbf72491e84129e9682be688477c61ba0cd6145"
+   },
+   {
+    "path": "supplementary_v6.zip/lean4_v6/lakefile.toml",
+    "bytes": 172,
+    "sha256": "c4c4bc0bca9b1093f5b61487067187b5f292d2a557d28f3c16db58633b757396"
+   },
+   {
+    "path": "supplementary_v6.zip/lean4_v6/lean-toolchain",
+    "bytes": 25,
+    "sha256": "d24fed434d3b13adfaab57724a0a7f270ea8bf1c818b5ae5cf25cbce24dd685c"
+   },
+   {
+    "path": "supplementary_v6.zip/scripts/generate_v6_figures.py",
+    "bytes": 17848,
+    "sha256": "313120113e13c451a92c2db44f9295bdf505064437123938f4defb5c12797420"
+   },
+   {
+    "path": "supplementary_v6.zip/scripts/run_v6_experiments.py",
+    "bytes": 28097,
+    "sha256": "f32ba753e2e023bf44c3b083b28d8eff9967be2427af39da94d43df29f078a20"
+   }
+  ]
+ },
+ "lean_toolchain": {
+  "version": "4.21.0",
+  "url": "https://github.com/leanprover/lean4/releases/download/v4.21.0/lean-4.21.0-linux.tar.zst",
+  "sha256": "455c6df09d5bd54d2a51b137939c47e2dda816d512ac789c4b3642c9bf98bde8"
+ },
+ "prior_rlt_research": {
+  "repository": "https://github.com/thinkthoughts/rlt-fns",
+  "main": "ce43cf8",
+  "branch_rlt_fns_001b": "7015035e8b78c3e75f428316a81d9b7f4701b6ff",
+  "status": "read only, unchanged"
+ }
+}
