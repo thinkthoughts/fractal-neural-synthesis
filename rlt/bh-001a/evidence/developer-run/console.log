@@ -1,0 +1,33 @@
+PASS         resources  disk 55.4 GB free, memory 7.4 GB available
+PASS         sealed manifest  all files match
+PASS         source latex_source_v6.zip  
+PASS         source supplementary_v6.zip  
+PASS         Lean version  
+PASS         upstream suite runs  
+PASS         upstream telemetry reproduced to 1e-9  1491 values, worst 1.9e-15 .exp2_yang_baxter_page.rmse_procedural_yb_nats
+PASS         upstream Lean: 20 theorems, standard axioms only  20 theorems, axioms ['Classical.choice', 'Quot.sound', 'propext']
+PASS         control: R with one flipped sign is rejected  
+PASS         RLT Lean statements  
+PASS         control: RLT Lean mutant 0 is rejected  
+PASS         control: RLT Lean mutant 1 is rejected  
+PASS         control: RLT Lean mutant 2 is rejected  
+PASS         Page curve, 16 published seeds, independent code  (0.9999873099534998, 0.9999846017111541)
+PASS         YBE exact residual, with failing controls  
+PASS         R is Clifford, with a failing control  {'XI': '+ZX', 'ZI': '-XX', 'IX': '+IX', 'IZ': '+YY'}
+PASS         every YB circuit equals a CNOT circuit on the same seed  {'min_overlap': 0.9999999999999764, 'max_state_diff_up_to_phase': 8.368490162674559e-16, 'max_entropy_diff_nats': 3.6415315207705135e-14}
+PASS         no adjacent R sites for a braid move  
+PASS         A1 no Page advantage over CNOT (CI inside ±0.005 nats)  [0.0017668570330643027, 0.0006905520857462108, 0.0028431619803823945]
+PASS         negative controls miss the Page curve  
+PASS         A2 no depth advantage over CNOT  {'4': {'yb': 4, 'cnot': 4, 'dressed': 4, 'iswap': 8}, '6': {'yb': 9, 'cnot': 9, 'dressed': 11, 'iswap': 8}, '8': {'yb': 12, 'cnot': 12, 'dre
+PASS         A3 YB unitarity error above CNOT in every precision  {'fp16': (0.013128423052970996, 0.006073329234782764), 'fp32': (1.753094587071577e-06, 6.569770949132599e-07), 'fp64': (8.40622314468794e-15
+PASS         exact composed circuits are unitary on |0>  
+PASS         A4 no exact-arithmetic saving  (1232069, 1221816)
+PASS         exact Cayley product unitary to 1000 steps, control rejected  14958 bits
+PASS         state-norm test misses a non-unitary gate that the full test catches  {'state_norm_error_from_zero_state': 9.547918011776346e-15, 'full_unitarity_error': 0.5303300858899124}
+PASS         A5 no robustness advantage  
+PASS         A7 pure braids do not reach the Page curve  0.5926953770736352
+PASS         D1 Haar negative control is valid  
+PASS         D1 YBE-linked effect with published sampling  [0.13055337101455633, 0.1269232830191402, 0.13418345900997247]
+PASS         40-core curve recomputed; removing model terms raises R2  0.9822149426497827
+
+RLT-BH-001A ACCEPTANCE PASS: 31/31 checks, evidence in /home/claude/run2

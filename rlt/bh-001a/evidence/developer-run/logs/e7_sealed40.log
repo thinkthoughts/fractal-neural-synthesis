@@ -1,0 +1,4 @@
+$ /home/claude/run2/work/venv/bin/python /home/claude/clean2/rlt/bh-001a/scripts/e7_sealed40.py /home/claude/run2/results/e7_sealed40.json
+{"r2_full_model": 0.9822149426497827, "rmse": 214.18426080124945, "r2_without_Z9_term": 0.9845030144877607, "r2_without_Z9_and_phase_terms": 0.9846837790641949, "r2_without_both_and_switch_at_true_crossing": 0.9999999999999287, "true_crossing_t": 0.5698448448448448, "code_switch_t": 0.5}
+
+exit 0; 0.3 s

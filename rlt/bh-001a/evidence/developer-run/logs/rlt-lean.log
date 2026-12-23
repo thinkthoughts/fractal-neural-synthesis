@@ -1,0 +1,16 @@
+$ /home/claude/run2/work/lean-4.21.0-linux/bin/lean /home/claude/clean2/rlt/bh-001a/lean/RltBh001a.lean
+/home/claude/clean2/rlt/bh-001a/lean/RltBh001a.lean:78:31: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/clean2/rlt/bh-001a/lean/RltBh001a.lean:80:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/clean2/rlt/bh-001a/lean/RltBh001a.lean:86:89: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/clean2/rlt/bh-001a/lean/RltBh001a.lean:88:99: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/clean2/rlt/bh-001a/lean/RltBh001a.lean:104:66: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+'RltBh001a.R_ybe' does not depend on any axioms
+'RltBh001a.CNOT_not_ybe' does not depend on any axioms
+'RltBh001a.R_is_pauli_rotation' does not depend on any axioms
+'RltBh001a.R_is_clifford' does not depend on any axioms
+'RltBh001a.R_locally_equivalent_CNOT' does not depend on any axioms
+'RltBh001a.rot_unitary' does not depend on any axioms
+'RltBh001a.mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001a.composed_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit 0; 5.7 s

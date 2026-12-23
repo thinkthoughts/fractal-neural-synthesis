@@ -1,0 +1,5 @@
+$ /home/claude/run2/work/venv/bin/python -c import zstandard,tarfile,sys
+with open(sys.argv[1],'rb') as f: tarfile.open(fileobj=zstandard.ZstdDecompressor().stream_reader(f),mode='r|').extractall(sys.argv[2]) /home/claude/run2/work/lean.tar.zst /home/claude/run2/work
+<string>:2: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+
+exit 0; 4.2 s

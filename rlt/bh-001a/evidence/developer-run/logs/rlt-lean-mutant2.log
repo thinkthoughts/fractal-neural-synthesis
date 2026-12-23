@@ -1,0 +1,54 @@
+$ /home/claude/run2/work/lean-4.21.0-linux/bin/lean /home/claude/run2/work/mutant2.lean
+/home/claude/run2/work/mutant2.lean:78:31: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/run2/work/mutant2.lean:80:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/run2/work/mutant2.lean:80:43: error: `grind` failed
+case grind
+g : Gen
+h :
+  ¬-1 * ((g.q * g.q + (g.a * g.a + g.b * g.b + g.c * g.c)) * (g.q * g.q + (g.a * g.a + g.b * g.b + g.c * g.c))) +
+              2 * g.q * g.b * (2 * g.q * g.b) +
+            2 * g.q * g.c * (2 * g.q * g.c) +
+          3 * g.q * g.a * (3 * g.q * g.a) +
+        (g.q * g.q - (g.a * g.a + g.b * g.b + g.c * g.c)) * (g.q * g.q - (g.a * g.a + g.b * g.b + g.c * g.c)) =
+      0
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] ¬-1 *
+                      ((g.q * g.q + (g.a * g.a + g.b * g.b + g.c * g.c)) *
+                        (g.q * g.q + (g.a * g.a + g.b * g.b + g.c * g.c))) +
+                    2 * g.q * g.b * (2 * g.q * g.b) +
+                  2 * g.q * g.c * (2 * g.q * g.c) +
+                3 * g.q * g.a * (3 * g.q * g.a) +
+              (g.q * g.q - (g.a * g.a + g.b * g.b + g.c * g.c)) * (g.q * g.q - (g.a * g.a + g.b * g.b + g.c * g.c)) =
+            0
+  [eqc] False propositions
+    [prop] -1 *
+                    ((g.q * g.q + (g.a * g.a + g.b * g.b + g.c * g.c)) *
+                      (g.q * g.q + (g.a * g.a + g.b * g.b + g.c * g.c))) +
+                  2 * g.q * g.b * (2 * g.q * g.b) +
+                2 * g.q * g.c * (2 * g.q * g.c) +
+              3 * g.q * g.a * (3 * g.q * g.a) +
+            (g.q * g.q - (g.a * g.a + g.b * g.b + g.c * g.c)) * (g.q * g.q - (g.a * g.a + g.b * g.b + g.c * g.c)) =
+          0
+  [cutsat] Assignment satisfying linear constraints
+    [assign] g.a := 11
+    [assign] g.b := 13
+    [assign] g.c := 15
+    [assign] g.q := 8
+  [ring] Ring `Int`
+    [diseqs] Disequalities
+      [_] ¬5 * (g.q ^ 2 * g.a ^ 2) = 0
+/home/claude/run2/work/mutant2.lean:86:89: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/run2/work/mutant2.lean:88:99: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/run2/work/mutant2.lean:104:66: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+'RltBh001a.R_ybe' does not depend on any axioms
+'RltBh001a.CNOT_not_ybe' does not depend on any axioms
+'RltBh001a.R_is_pauli_rotation' does not depend on any axioms
+'RltBh001a.R_is_clifford' does not depend on any axioms
+'RltBh001a.R_locally_equivalent_CNOT' does not depend on any axioms
+'RltBh001a.rot_unitary' does not depend on any axioms
+'RltBh001a.mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001a.composed_unitary' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+exit 1; 5.3 s

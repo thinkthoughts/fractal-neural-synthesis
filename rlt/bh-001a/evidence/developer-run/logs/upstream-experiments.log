@@ -1,0 +1,11 @@
+$ /home/claude/run2/work/venv/bin/python run_v6_experiments.py
+=== WERR Paper 7 v6.0 Hardened Telemetry Summary ===
+[Exp 1] Dual d=9 GKP: isom=0.0e+00, KL(200)=0.0e+00, p2D(Delta=0.10)=5.889e-05
+[Exp 2] 10-Qubit (depth=16) Static Scrambling: 32B YB R^2=0.999987 (RMSE=0.0036), 32B CNOT R^2=0.999985 (RMSE=0.0040), Haar R^2=0.999999 (RMSE=0.0008), Peak k=5: YB=2.958+/-0.023 vs Page=2.966
+[Exp 3] Exact Complex 2x2 1000-Step Cayley Drift: fp16=1.196, fp32=2.134e-05, fp64=3.903e-14 (exact Q verified to 50 steps = 0.0)
+[Exp 5A] RK4 Raychaudhuri ODE: flare-out crossing lam=0.82, peak theta=0.574 > 0
+[Exp 5B] Kerr a*=0.90 kappa_-=0.3864, turnaround v=15.53M, m_PI(60)/M=2.762e+05 vs cutoff=1.349
+[Exp 6] Niemeier A_8^3: det(C8)=9, |G_glue|=27, norms={'0': 1, '4': 18, '6': 8}, |G_umbral|=12 (Dih_6 ~= Z_2 x S_3 (order 12))
+[Exp 7] Sealed 40-Core SHA256=c979a95842688ea9...: R^2_werr=0.982215, R^2_hawk(sample)=-3.560, stress in [0.85, 1.34]
+
+exit 0; 1.1 s

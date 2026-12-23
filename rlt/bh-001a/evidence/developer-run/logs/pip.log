@@ -1,0 +1,3 @@
+$ /home/claude/run2/work/venv/bin/python -m pip install -q numpy>=2,<3 scipy zstandard
+
+exit 0; 2.0 s

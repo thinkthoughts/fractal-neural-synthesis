@@ -1,0 +1,15 @@
+$ /home/claude/run2/work/lean-4.21.0-linux/bin/lake build
+✖ [2/7] Building BlackHoleV6
+trace: .> LEAN_PATH=/home/claude/run2/work/mut/.lake/build/lib/lean /home/claude/run2/work/lean-4.21.0-linux/bin/lean /home/claude/run2/work/mut/BlackHoleV6.lean -R /home/claude/run2/work/mut -o /home/claude/run2/work/mut/.lake/build/lib/lean/BlackHoleV6.olean -i /home/claude/run2/work/mut/.lake/build/lib/lean/BlackHoleV6.ilean -c /home/claude/run2/work/mut/.lake/build/ir/BlackHoleV6.c --json
+error: BlackHoleV6.lean:413:2: tactic 'decide' proved that the proposition
+  ∀ (i j : Fin 4), matMul (matTranspose R_int) R_int i j = matScale 2 (matId 4) i j
+is false
+error: BlackHoleV6.lean:419:2: tactic 'decide' proved that the proposition
+  ∀ (i j : Fin 8), matMul (matMul R12 R23) R12 i j = matMul (matMul R23 R12) R23 i j
+is false
+error: Lean exited with code 1
+Some required builds logged failures:
+- BlackHoleV6
+error: build failed
+
+exit 1; 11.3 s

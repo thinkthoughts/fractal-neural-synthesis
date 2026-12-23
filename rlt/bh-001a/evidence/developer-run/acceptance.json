@@ -1,0 +1,165 @@
+{
+ "verdict": "PASS",
+ "commit": "fcb1c8431f0a41417421ecabe5a50b1b1968b80e",
+ "utc": "2026-12-23T01:04:10Z",
+ "platform": "Linux-6.18.44-fc-v4990-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "peak_child_rss_mb": 948,
+ "checks": [
+  {
+   "check": "resources",
+   "status": "PASS",
+   "detail": "disk 55.4 GB free, memory 7.4 GB available"
+  },
+  {
+   "check": "sealed manifest",
+   "status": "PASS",
+   "detail": "all files match"
+  },
+  {
+   "check": "source latex_source_v6.zip",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "source supplementary_v6.zip",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Lean version",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream suite runs",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "upstream telemetry reproduced to 1e-9",
+   "status": "PASS",
+   "detail": "1491 values, worst 1.9e-15 .exp2_yang_baxter_page.rmse_procedural_yb_nats"
+  },
+  {
+   "check": "upstream Lean: 20 theorems, standard axioms only",
+   "status": "PASS",
+   "detail": "20 theorems, axioms ['Classical.choice', 'Quot.sound', 'propext']"
+  },
+  {
+   "check": "control: R with one flipped sign is rejected",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "RLT Lean statements",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: RLT Lean mutant 0 is rejected",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: RLT Lean mutant 1 is rejected",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "control: RLT Lean mutant 2 is rejected",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Page curve, 16 published seeds, independent code",
+   "status": "PASS",
+   "detail": "(0.9999873099534998, 0.9999846017111541)"
+  },
+  {
+   "check": "YBE exact residual, with failing controls",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "R is Clifford, with a failing control",
+   "status": "PASS",
+   "detail": "{'XI': '+ZX', 'ZI': '-XX', 'IX': '+IX', 'IZ': '+YY'}"
+  },
+  {
+   "check": "every YB circuit equals a CNOT circuit on the same seed",
+   "status": "PASS",
+   "detail": "{'min_overlap': 0.9999999999999764, 'max_state_diff_up_to_phase': 8.368490162674559e-16, 'max_entropy_diff_nats': 3.6415315207705135e-14}"
+  },
+  {
+   "check": "no adjacent R sites for a braid move",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "A1 no Page advantage over CNOT (CI inside \u00b10.005 nats)",
+   "status": "PASS",
+   "detail": "[0.0017668570330643027, 0.0006905520857462108, 0.0028431619803823945]"
+  },
+  {
+   "check": "negative controls miss the Page curve",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "A2 no depth advantage over CNOT",
+   "status": "PASS",
+   "detail": "{'4': {'yb': 4, 'cnot': 4, 'dressed': 4, 'iswap': 8}, '6': {'yb': 9, 'cnot': 9, 'dressed': 11, 'iswap': 8}, '8': {'yb': 12, 'cnot': 12, 'dressed': 14, 'iswap': 10}, '10': {'yb': 14, 'cnot': 14, 'dressed': 17, 'iswap': 10}, '12': {'yb': 16, 'cnot': 16, 'dressed': 20, 'iswap': 10}}"
+  },
+  {
+   "check": "A3 YB unitarity error above CNOT in every precision",
+   "status": "PASS",
+   "detail": "{'fp16': (0.013128423052970996, 0.006073329234782764), 'fp32': (1.753094587071577e-06, 6.569770949132599e-07), 'fp64': (8.40622314468794e-15, 1.4787416474078016e-15)}"
+  },
+  {
+   "check": "exact composed circuits are unitary on |0>",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "A4 no exact-arithmetic saving",
+   "status": "PASS",
+   "detail": "(1232069, 1221816)"
+  },
+  {
+   "check": "exact Cayley product unitary to 1000 steps, control rejected",
+   "status": "PASS",
+   "detail": "14958 bits"
+  },
+  {
+   "check": "state-norm test misses a non-unitary gate that the full test catches",
+   "status": "PASS",
+   "detail": "{'state_norm_error_from_zero_state': 9.547918011776346e-15, 'full_unitarity_error': 0.5303300858899124}"
+  },
+  {
+   "check": "A5 no robustness advantage",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "A7 pure braids do not reach the Page curve",
+   "status": "PASS",
+   "detail": "0.5926953770736352"
+  },
+  {
+   "check": "D1 Haar negative control is valid",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "D1 YBE-linked effect with published sampling",
+   "status": "PASS",
+   "detail": "[0.13055337101455633, 0.1269232830191402, 0.13418345900997247]"
+  },
+  {
+   "check": "40-core curve recomputed; removing model terms raises R2",
+   "status": "PASS",
+   "detail": "0.9822149426497827"
+  }
+ ]
+}

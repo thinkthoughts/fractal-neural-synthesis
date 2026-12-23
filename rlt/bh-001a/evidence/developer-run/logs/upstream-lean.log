@@ -1,0 +1,31 @@
+$ /home/claude/run2/work/lean-4.21.0-linux/bin/lake build
+info: blackhole_v6: no previous manifest, creating one from scratch
+info: toolchain not updated; no toolchain information found
+✔ [2/7] Built BlackHoleV6
+ℹ [4/7] Built VerifyV6
+info: VerifyV6.lean:6:0: 'BlackHoleV6.Z9.ring_closure_add_mul' depends on axioms: [propext]
+info: VerifyV6.lean:7:0: 'BlackHoleV6.Z9.I3_ideal_absorption' depends on axioms: [propext]
+info: VerifyV6.lean:8:0: 'BlackHoleV6.Z9.Kerror_inter_I3_exact' does not depend on any axioms
+info: VerifyV6.lean:9:0: 'BlackHoleV6.Z9.dr_semiring_homomorphism' depends on axioms: [propext]
+info: VerifyV6.lean:10:0: 'BlackHoleV6.Z9.discrete_cotangent_vanishes' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:12:0: 'BlackHoleV6.GKP.phi_enc_isometry' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:13:0: 'BlackHoleV6.GKP.dual_retraction_left_inverse' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:14:0: 'BlackHoleV6.GKP.projector_idempotent_self_adjoint' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:15:0: 'BlackHoleV6.GKP.knill_laflamme_gauge_decoupling' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:17:0: 'BlackHoleV6.YangBaxter.R_unitary' does not depend on any axioms
+info: VerifyV6.lean:18:0: 'BlackHoleV6.YangBaxter.yang_baxter_eq' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:19:0: 'BlackHoleV6.YangBaxter.entangling_maximal_concurrence' does not depend on any axioms
+info: VerifyV6.lean:20:0: 'BlackHoleV6.YangBaxter.cayley_su2_unitary' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:22:0: 'BlackHoleV6.NiemeierA8.cartan_A8_det_and_invariants' does not depend on any axioms
+info: VerifyV6.lean:23:0: 'BlackHoleV6.NiemeierA8.cartan_A8_positive_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VerifyV6.lean:24:0: 'BlackHoleV6.NiemeierA8.glue_code_27_even_integral_no_extra_roots' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:26:0: 'BlackHoleV6.Horizon.pure_state_purity_and_complementarity' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:27:0: 'BlackHoleV6.Horizon.horizon_stress_quenching' does not depend on any axioms
+info: VerifyV6.lean:28:0: 'BlackHoleV6.Horizon.raychaudhuri_defocusing_pos' depends on axioms: [propext, Quot.sound]
+info: VerifyV6.lean:29:0: 'BlackHoleV6.Horizon.discrete_div_curl_zero' depends on axioms: [propext, Quot.sound]
+✔ [5/7] Built VerifyV6:c.o
+✔ [6/7] Built BlackHoleV6:c.o
+✔ [7/7] Built verify_v6
+Build completed successfully.
+
+exit 0; 14.2 s

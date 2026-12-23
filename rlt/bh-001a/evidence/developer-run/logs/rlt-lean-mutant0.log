@@ -1,0 +1,31 @@
+$ /home/claude/run2/work/lean-4.21.0-linux/bin/lean /home/claude/run2/work/mutant0.lean
+/home/claude/run2/work/mutant0.lean:35:28: error: tactic 'decide' proved that the proposition
+  YBE R
+is false
+/home/claude/run2/work/mutant0.lean:40:84: error: tactic 'decide' proved that the proposition
+  R = madd (kron I2 I2) (scale (0, 1) (kron Y X))
+is false
+/home/claude/run2/work/mutant0.lean:48:67: error: tactic 'decide' proved that the proposition
+  mul (mul R (kron X I2)) (tr R) = scale (2, 0) (kron Z X) ∧
+    mul (mul R (kron Z I2)) (tr R) = scale (-2, 0) (kron X X) ∧
+      mul (mul R (kron I2 X)) (tr R) = scale (2, 0) (kron I2 X) ∧
+        mul (mul R (kron I2 Z)) (tr R) = scale (2, 0) (kron Y Y)
+is false
+/home/claude/run2/work/mutant0.lean:57:100: error: tactic 'decide' proved that the proposition
+  mul (mul (kron (mul (rot X) (rot Z)) (rot X)) CNOT) (kron (rotInv X) I2) = scale (2, 2) R
+is false
+/home/claude/run2/work/mutant0.lean:78:31: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/run2/work/mutant0.lean:80:43: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/run2/work/mutant0.lean:86:89: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/run2/work/mutant0.lean:88:99: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+/home/claude/run2/work/mutant0.lean:104:66: warning: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+'RltBh001a.R_ybe' depends on axioms: [sorryAx]
+'RltBh001a.CNOT_not_ybe' does not depend on any axioms
+'RltBh001a.R_is_pauli_rotation' depends on axioms: [sorryAx]
+'RltBh001a.R_is_clifford' depends on axioms: [sorryAx]
+'RltBh001a.R_locally_equivalent_CNOT' depends on axioms: [sorryAx]
+'RltBh001a.rot_unitary' does not depend on any axioms
+'RltBh001a.mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RltBh001a.composed_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit 1; 2.7 s
