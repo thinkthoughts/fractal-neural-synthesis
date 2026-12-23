@@ -1,0 +1,45 @@
+{
+ "schema": "rlt-bh-acceptance/2",
+ "registered": "2026-12-22",
+ "environment": "Dan Hawkley's VPS, separate from the developer session",
+ "acceptances": [
+  {
+   "milestone": "RLT-BH-001A",
+   "result": "PASS",
+   "checks_passed": 31,
+   "checks_total": 31,
+   "candidate_commit": "38ac601770c2893ec600d4c47f4a6cb0d30c91c2",
+   "candidate_seal_sha256": "44eab9a9efa18954e7cbaf9ed90fcfdb3581ca8da96459cc65db1ccc0b9c58ad",
+   "vps_archive_sha256": "a40c03d82aebdbd2b03e0c3954bd4bbbbb4601cf37f3fe538492d8f5b4a5cbab",
+   "provenance": {
+    "result": "VPS-reported by Dan Hawkley",
+    "vps_archive_sha256": "VPS-reported by Dan Hawkley",
+    "internal_checksums": "VPS-reported as passing",
+    "candidate_seal_sha256": "computed in this session from the candidate commit"
+   },
+   "archive_received": false,
+   "archive_independently_inspected": false,
+   "scope": "The 001A evidence reproduces under the 001A acceptance code. Two weak checks in that code are corrected in 001B."
+  },
+  {
+   "milestone": "RLT-BH-001B",
+   "result": "PASS",
+   "checks_passed": 49,
+   "checks_total": 49,
+   "candidate_commit": "e6edb63a473a07a20c7a04da36b35b1621da253d",
+   "candidate_seal_sha256": "7fdbd45e8378965822fb1f6de1705118146fa093648080b15633139de3057bdd",
+   "vps_archive_sha256": "b6751a05536edb113962f27c10e4f16c582abbb06e89228dda4761eec5782858",
+   "provenance": {
+    "result": "VPS-reported by Dan Hawkley",
+    "vps_archive_sha256": "VPS-reported by Dan Hawkley",
+    "internal_checksums": "VPS-reported as passing",
+    "candidate_seal_sha256": "computed in this session from the candidate commit"
+   },
+   "archive_received": false,
+   "archive_independently_inspected": false,
+   "scope": "The 001B evidence reproduces, including the H5 verdict NOT ESTABLISHED and the mixed iSWAP verdicts."
+  }
+ ],
+ "supersedes": "rlt/bh-001b/ACCEPTANCE-001A.json, which stays unchanged and was written before the archive hash was available",
+ "not_covered": "A PASS means the evidence reproduces. It is not an endorsement of every claim in the paper or of any general mechanism."
+}
