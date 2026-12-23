@@ -1,0 +1,12 @@
+{
+ "schema": "rlt-bh-acceptance/1",
+ "milestone": "RLT-BH-001A",
+ "result": "PASS",
+ "commit": "38ac601770c2893ec600d4c47f4a6cb0d30c91c2",
+ "seal_sha256_of_SHA256SUMS": "44eab9a9efa18954e7cbaf9ed90fcfdb3581ca8da96459cc65db1ccc0b9c58ad",
+ "environment": "Dan Hawkley's VPS (independent of the developer session)",
+ "registered": "2026-12-22",
+ "provenance": "Reported by Dan Hawkley in the instruction that opened RLT-BH-001B. The VPS files (acceptance.json, SHA256SUMS, logs) were not supplied to this session, so their hashes are not recorded here.",
+ "vps_evidence_sha256": null,
+ "scope": "The PASS confirms that the 001A evidence reproduces under the 001A acceptance code. Two of that code's checks were too weak; see CORRECTIONS-001A.md."
+}
