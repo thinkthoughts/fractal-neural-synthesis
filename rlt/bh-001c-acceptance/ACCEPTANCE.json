@@ -1,0 +1,38 @@
+{
+ "schema": "rlt-bh-acceptance/2",
+ "milestone": "RLT-BH-001C",
+ "registered": "2026-12-23",
+ "result": "PASS",
+ "checks_passed": 70,
+ "checks_total": 70,
+ "pr_candidate": "63f5a2454754d63133f625e85ca04848645ec16f",
+ "evidence_candidate": "5ca9887698775405da438166bba95a21100f9c62",
+ "evidence_seal_sha256": "7c578c73e81271a8eae96ad589714c294bf938522334b0b2fdd4bf40dccd3deb",
+ "provenance": {
+  "result": "VPS-reported by Dan Hawkley",
+  "internal_checksums": "VPS-reported as matching",
+  "evidence_seal_sha256": "computed in the developer session"
+ },
+ "archive_sha256": null,
+ "archive_received": false,
+ "archive_independently_inspected": false,
+ "pins_rechecked": {
+  "date": "2026-12-23",
+  "upstream_master": "2a93fe5e2dc071697514998f0df4abe8d5d9f402",
+  "candidate_parent": "2a93fe5e2dc071697514998f0df4abe8d5d9f402",
+  "merges_cleanly": true
+ },
+ "pull_request": {
+  "opened": false,
+  "base": "pCwOrM/fractal-neural-synthesis:master",
+  "head": "thinkthoughts:rlt-bh-001c"
+ },
+ "finding_after_acceptance": {
+  "id": "C-F1",
+  "where": "lean/PublishedCircuitUnitarity.lean, header comment, lines 31-32",
+  "defect": "States that sqrt(S) lies outside Z[i]. For the published circuit (L*m = 80) S is a perfect square, so sqrt(S) is an integer. The correct reason is that 1/sqrt(S) is a fraction.",
+  "effect_on_proofs": "none; comment only",
+  "candidate_changed": false,
+  "proposed_fix": "header-comment.patch"
+ }
+}
