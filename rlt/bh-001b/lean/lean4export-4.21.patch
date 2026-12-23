@@ -1,0 +1,41 @@
+--- a/Export.lean
++++ b/Export.lean
+@@ -64,10 +64,7 @@
+   for (_, constInfo) in env.constants do
+     if let .recInfo recVal := constInfo then
+       for indName in recVal.all do
+-        recursorMap := recursorMap.alter indName <|
+-          fun
+-          | none => some <| NameSet.empty.insert recVal.name
+-          | some recNames => some <| recNames.insert recVal.name
++        recursorMap := recursorMap.insert indName ((recursorMap.find? indName |>.getD NameSet.empty).insert recVal.name)
+   modify fun st => { st with
+     exportMData   := cliOptions.any (· == "--export-mdata")
+     exportUnsafe  := cliOptions.any (· == "--export-unsafe")
+@@ -144,7 +141,7 @@
+     -- (e.g., nanoda_lib) treat expressions as identical regardless of this optimization hint.
+     -- Without normalization, the same expression can get different indices, causing parse errors.
+     -- See: https://github.com/ammkrn/lean4export/commit/eb023e5
+-    pure <| e.updateLet! (← removeMData d) (← removeMData v) (← removeMData b) false
++    pure <| e.updateLet! (← removeMData d) (← removeMData v) (← removeMData b)
+   | .forallE _ d b _ =>
+     pure <| e.updateForallE! (← removeMData d) (← removeMData b)
+   | .proj _ _ e2 =>
+@@ -222,7 +219,7 @@
+     let charOfNat := ``Char.ofNat
+     if (!(← get).visitedConstants.contains charOfNat) && ((← read).env.find? charOfNat).isSome
+     then dumpConstant charOfNat
+-    let stringOfList := ``String.ofList
++    let stringOfList := ``String.mk
+     if (!(← get).visitedConstants.contains stringOfList) && ((← read).env.find? stringOfList).isSome
+     then dumpConstant stringOfList
+ 
+@@ -319,7 +316,7 @@
+         | _ => panic! "Expected a `ConstantInfo.ctorInfo`."
+       modify fun st => { st with visitedConstants:= st.visitedConstants.insert indName }
+       dumpDeps val.type
+-      if let .some names := (← get).recursorMap.get? baseIndVal.name
++      if let .some names := (← get).recursorMap.find? baseIndVal.name
+       then recursorNames := recursorNames.union names
+       else assert! ctorVals.size == 0
+ 

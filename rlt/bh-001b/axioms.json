@@ -1,0 +1,288 @@
+{
+ "note": "Registered axiom set of every theorem. The upstream sets equal Table 5 of the paper.",
+ "upstream": {
+  "BlackHoleV6.Z9.ring_closure_add_mul": [
+   "propext"
+  ],
+  "BlackHoleV6.Z9.I3_ideal_absorption": [
+   "propext"
+  ],
+  "BlackHoleV6.Z9.Kerror_inter_I3_exact": [],
+  "BlackHoleV6.Z9.dr_semiring_homomorphism": [
+   "propext"
+  ],
+  "BlackHoleV6.Z9.discrete_cotangent_vanishes": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.GKP.phi_enc_isometry": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.GKP.dual_retraction_left_inverse": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.GKP.projector_idempotent_self_adjoint": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.GKP.knill_laflamme_gauge_decoupling": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.YangBaxter.R_unitary": [],
+  "BlackHoleV6.YangBaxter.yang_baxter_eq": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.YangBaxter.entangling_maximal_concurrence": [],
+  "BlackHoleV6.YangBaxter.cayley_su2_unitary": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.NiemeierA8.cartan_A8_det_and_invariants": [],
+  "BlackHoleV6.NiemeierA8.cartan_A8_positive_definite": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.NiemeierA8.glue_code_27_even_integral_no_extra_roots": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.Horizon.pure_state_purity_and_complementarity": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.Horizon.horizon_stress_quenching": [],
+  "BlackHoleV6.Horizon.raychaudhuri_defocusing_pos": [
+   "Quot.sound",
+   "propext"
+  ],
+  "BlackHoleV6.Horizon.discrete_div_curl_zero": [
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "rlt_001a": {
+  "RltBh001a.R_ybe": [],
+  "RltBh001a.CNOT_not_ybe": [],
+  "RltBh001a.R_is_pauli_rotation": [],
+  "RltBh001a.R_is_clifford": [],
+  "RltBh001a.R_locally_equivalent_CNOT": [],
+  "RltBh001a.rot_unitary": [],
+  "RltBh001a.mat_mul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001a.composed_unitary": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "rlt_001b": {
+  "RltBh001b.upd_same": [
+   "propext"
+  ],
+  "RltBh001b.upd_other": [
+   "propext"
+  ],
+  "RltBh001b.upd_upd": [
+   "Quot.sound"
+  ],
+  "RltBh001b.upd_self": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.upd_comm": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.upd_left": [
+   "propext"
+  ],
+  "RltBh001b.upd3": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.gadd_comm": [
+   "propext"
+  ],
+  "RltBh001b.gadd4": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.gmul_gadd": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.gadd_gmul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.gmul_assoc": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.gmul_comm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.gmul_left": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.conj_gadd": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.conj_gmul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.conj_conj": [
+   "propext"
+  ],
+  "RltBh001b.sB_congr": [
+   "propext"
+  ],
+  "RltBh001b.sB_mul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.mul_sB": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.conj_sB": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.sB_comm": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.sumR_congr": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.sumR_add": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.sumR_mul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.sumR_sB": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.upd_cons_zero": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.upd_cons_succ": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.sum_swap": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.inner_ap1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.inner_ap2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.ap1_adj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.ap2_adj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.inner_smul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.Gate.isometry": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.circuit_unitary": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.run_append": [
+   "propext"
+  ],
+  "RltBh001b.app_smul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.run_smul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.dressed_eq_R": [
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.circuit_local_equivalence": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.Gen.unit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.Rm_unit": [],
+  "RltBh001b.CNOTm_unit": [],
+  "RltBh001b.published_unitary": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.bonds_ten": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "RltBh001b.R_eq_rot": [],
+  "RltBh001b.pauli_ybe_iff": [],
+  "RltBh001b.pauli_anti_iff": [],
+  "RltBh001b.bare_CNOT_not_ybe": [],
+  "RltBh001b.CNOT_is_dressed_ZX": [],
+  "RltBh001b.local_equivalence_not_ybe_preserving": [],
+  "RltBh001b.anticommuting_without_ybe": [],
+  "RltBh001b.ybe_without_anticommuting": []
+ }
+}

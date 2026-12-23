@@ -1,0 +1,40 @@
+{
+ "schema": "rlt-bh-001b-sources/1",
+ "baseline": {
+  "branch": "rlt-bh-001a",
+  "commit": "38ac601770c2893ec600d4c47f4a6cb0d30c91c2"
+ },
+ "paper": "see ../bh-001a/sources.json",
+ "supplementary": {
+  "url": "https://zenodo.org/api/records/25433516/files/supplementary_v6.zip/content",
+  "sha256": "ec0a8512c436780dfac6da3513fca1ad8ab2d08665410e04e0de349fb21d548c"
+ },
+ "lean_toolchain": {
+  "version": "4.21.0",
+  "url": "https://github.com/leanprover/lean4/releases/download/v4.21.0/lean-4.21.0-linux.tar.zst",
+  "sha256": "455c6df09d5bd54d2a51b137939c47e2dda816d512ac789c4b3642c9bf98bde8"
+ },
+ "lean4export": {
+  "url": "https://github.com/leanprover/lean4export",
+  "commit": "df81913eee5519d5a88ae5b0fd701b5298cc29ab",
+  "license": "Apache-2.0",
+  "note": "Built on Lean 4.21.0 with lean/lean4export-4.21.patch (four API-name changes). RoundTrip.lean checks its output against Lean's own terms."
+ },
+ "nanoda": {
+  "url": "https://github.com/ammkrn/nanoda_lib",
+  "commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "cargo": [],
+  "binary": "nanoda_bin"
+ },
+ "oxilean": {
+  "url": "https://github.com/thinkthoughts/oxilean",
+  "commit": "fb610ffe3c2b3228f0ce064af50f89efe50ba484",
+  "upstream_tree": "906967a92fe89636fbf6c03b4baba748c0d30345",
+  "cargo": [
+   "-p",
+   "oxilean-verify"
+  ],
+  "binary": "oxilean-verify",
+  "note": "RLT-OXI-001 branch: upstream tree plus an RLT-generated Cargo.lock"
+ }
+}

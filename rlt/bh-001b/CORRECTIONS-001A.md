@@ -11,3 +11,7 @@ The sealed folder `rlt/bh-001a/` is unchanged. Corrections live here.
 | K5 | `FINDINGS.md`, F4: the effect "reverses for iSWAP" | It compared one axis-aligned gate with 50 random variants. Exploration for 001B found that rotated copies of iSWAP, which also satisfy the YBE, behave differently from that one gate. | Tested as H6 with a population of gates on both sides. |
 
 K1–K3 were raised by Dan Hawkley's review. K4 and K5 were found while preparing 001B.
+
+One defect in 001B's own runner was found and fixed during development: Nanoda reports success on an export with
+0 declarations, and the first version of the check accepted that. The runner now requires every registered theorem in
+the export and compares the number of checked declarations. An empty export is kept as a permanent control.
