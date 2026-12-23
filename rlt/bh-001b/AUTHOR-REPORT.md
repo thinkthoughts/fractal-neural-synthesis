@@ -1,6 +1,6 @@
 # Independent verification of Paper 7, v6.0: report for the authors
 
-**Draft. Not sent.** Prepared for Volkan, Yula and Asya Dagli by the RLT project (Dan Hawkley), with AI assistance (Claude).
+**Draft. Not sent.** Prepared for Volkan, Zerrin and Daghan Dagli by the RLT project (Dan Hawkley), with AI assistance (Claude).
 Paper: Zenodo 10.5281/zenodo.25433516.
 
 This work was possible because the release contains its seeds, scripts, data and Lean source. Every number we tried to

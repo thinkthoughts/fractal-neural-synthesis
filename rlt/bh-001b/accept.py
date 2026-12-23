@@ -84,8 +84,8 @@ try:
         T = SRC["lean_toolchain"]; tar = W / "lean.tar.zst"
         with urllib.request.urlopen(T["url"], timeout=600) as r, open(tar, "wb") as f: shutil.copyfileobj(r, f)
         if not test("Lean toolchain hash", sha(tar) == T["sha256"]): finish()
-        # only what `lean` itself needs: about 1.2 GB instead of 1.8 GB
-        code = "import zstandard,tarfile,sys\nskip=('.a','.ilean','.private','.server')\nwith open(sys.argv[1],'rb') as f:\n t=tarfile.open(fileobj=zstandard.ZstdDecompressor().stream_reader(f),mode='r|')\n for m in t:\n  p=m.name.split('/',1)[-1]\n  if p=='bin/lean' or (p.startswith('lib/lean/') and not p.endswith(skip)): t.extract(m,sys.argv[2])\n"
+        # only what `lean` itself needs: about 1.3 GB instead of 1.8 GB
+        code = "import zstandard,tarfile,sys\nskip=('.a','.ilean')\nwith open(sys.argv[1],'rb') as f:\n t=tarfile.open(fileobj=zstandard.ZstdDecompressor().stream_reader(f),mode='r|')\n for m in t:\n  p=m.name.split('/',1)[-1]\n  if p=='bin/lean' or (p.startswith('lib/lean/') and not p.endswith(skip)): t.extract(m,sys.argv[2])\n"
         if sh("lean-unpack", [py, "-c", code, tar, W]).returncode: raise RuntimeError("unpacking Lean failed")
         tar.unlink(); lean = W / "lean-4.21.0-linux/bin/lean"
     test("Lean version", "version 4.21.0" in sh("lean-version", [lean, "--version"]).text)
