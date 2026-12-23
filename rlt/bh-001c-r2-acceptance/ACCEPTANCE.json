@@ -1,0 +1,38 @@
+{
+ "schema": "rlt-bh-acceptance/2",
+ "milestone": "RLT-BH-001C-R2",
+ "registered": "2026-12-23",
+ "result": "PASS",
+ "checks_passed": 73,
+ "checks_total": 73,
+ "pr_candidate": "4cf9b3828a8cb483048036818a7359b9b39ecfff",
+ "evidence_candidate": "bdb9f48f367c017f01c059401a35372cba228df4",
+ "evidence_seal_sha256": "93de00d169e4bb964151a916a722bcc087b4181a1b70b8e99b8fc7ea8cb27db1",
+ "provenance": {
+  "result": "VPS-reported by Dan Hawkley",
+  "internal_checksums": "VPS-reported as matching",
+  "archive_sha256": "VPS-reported; not independently verified",
+  "evidence_seal_sha256": "computed in the developer session",
+  "commits": "pins of the issued acceptance command; the report did not restate them"
+ },
+ "archive_sha256": "98ccf79ec00fb80ad11e45f29a8b050b158ce73af88513af308a559bac58deb8",
+ "archive_received": false,
+ "archive_independently_inspected": false,
+ "pins_rechecked": {
+  "date": "2026-12-23",
+  "upstream_master": "2a93fe5e2dc071697514998f0df4abe8d5d9f402",
+  "candidate_parent": "2a93fe5e2dc071697514998f0df4abe8d5d9f402",
+  "merges_cleanly": true
+ },
+ "pull_request": {
+  "opened": false,
+  "base": "pCwOrM/fractal-neural-synthesis:master",
+  "head": "thinkthoughts:rlt-bh-001c-r2"
+ },
+ "supersedes_for_submission": {
+  "pr_candidate": "63f5a2454754d63133f625e85ca04848645ec16f",
+  "acceptance_record": "14918cf200f6b1cd212c7f855155eac68676f6cf",
+  "note": "earlier 70/70 record kept unchanged"
+ },
+ "finding_C-F1": "resolved in this candidate"
+}
