@@ -58,3 +58,15 @@ Note: exp(iπ/4 P⊗Q) for Paulis P, Q satisfies the YBE exactly when P ≠ Q.
   property of the gate it stays. If it comes from the biased Cayley sampling it goes.
 - B4 iSWAP against 50 random dressings of iSWAP, same criterion as B2.
 - A7 as registered: random braid words and the R brickwork without local layers.
+
+## Amendment 2 (exploratory, written after B1–B4)
+
+B2 was met with upstream Cayley locals (R above 199 of 200 dressings) and B4 was not
+(iSWAP below all 50). B2 also mixes two changes: it breaks the YBE and adds local
+rotations. A cleaner family is G(p,q) = exp(iπ/4 p·σ ⊗ q·σ) for unit vectors p, q. Every
+member is in the CNOT class with no added local rotation, and its YBE residual is
+proportional to |p·q|, so it vanishes exactly when p ⊥ q.
+
+- C1 Rank correlation between |p·q| and half-cut entropy at depths 4 and 16, over random
+  (p,q), with Cayley locals and with Haar locals. YBE-LINKED if the 95% CI excludes 0.
+- C2 Size of the link at depth 16, compared with the gain from switching to iSWAP.
