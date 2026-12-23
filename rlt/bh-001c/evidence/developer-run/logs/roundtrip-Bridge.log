@@ -1,0 +1,4 @@
+$ /home/claude/rund/work/lean-4.21.0-linux/bin/lean --run /home/claude/clean_g/rlt/bh-001c/lean/RoundTrip.lean Bridge /home/claude/rund/work/Bridge.ndjson
+compared 252 constants, 0 mismatches, axioms #[]
+
+exit 0; 2.8 s

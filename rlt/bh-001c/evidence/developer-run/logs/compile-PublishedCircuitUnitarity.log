@@ -1,0 +1,11 @@
+$ /home/claude/rund/work/lean-4.21.0-linux/bin/lean -o /home/claude/rund/work/mod/PublishedCircuitUnitarity.olean /home/claude/rund/work/mod/PublishedCircuitUnitarity.lean
+'PublishedCircuit.gate_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.circuit_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.rotation_unitary' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.R_int_unitary' does not depend on any axioms
+'PublishedCircuit.published_scale' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_scale_pos' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_circuit_unitary' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_bonds_ten' depends on axioms: [propext, Quot.sound]
+
+exit 0; 5.6 s

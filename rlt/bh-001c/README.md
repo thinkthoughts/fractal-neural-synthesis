@@ -57,3 +57,6 @@ python3 rlt/bh-001c/accept.py --out ~/bh-001c-run
 
 Accept on `RLT-BH-001C ACCEPTANCE PASS` with exit 0. Exit 1 means a check disagreed. Exit 3 means a step could not run. To reuse existing
 kernels, add `--nanoda PATH/nanoda_bin --oxilean PATH/oxilean-verify`. The runner fetches the candidate by its commit hash.
+
+The developer run (`evidence/developer-run/`, code at `96c6b1f`) came from a fresh GitHub clone and passed 70/70 in under 10 minutes on two cores,
+with a disk peak of 1.8 GiB in the output folder. Cargo's own download cache is extra.

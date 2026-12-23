@@ -1,0 +1,4 @@
+$ /home/claude/rund/work/oxilean-verify --limits corpus --quiet --no-color --json-full --json /home/claude/rund/work/Refutations.oxi.json /home/claude/rund/work/Refutations.ndjson
+1525 verified · 0 unsupported · 0 rejected
+
+exit 0; 1.3 s

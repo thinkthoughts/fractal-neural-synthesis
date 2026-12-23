@@ -1,0 +1,3 @@
+$ git -C /home/claude/rund/work/candidate sparse-checkout set lean .github src tests
+
+exit 0; 0.0 s

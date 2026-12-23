@@ -1,0 +1,3 @@
+$ /home/claude/rund/work/lean-4.21.0-linux/bin/lean --run /home/claude/rund/work/lean4export/Main.lean PublishedCircuitUnitarity -- PublishedCircuit.gate_preserves_inner PublishedCircuit.circuit_preserves_inner PublishedCircuit.rotation_unitary PublishedCircuit.R_int_unitary PublishedCircuit.published_scale PublishedCircuit.published_scale_pos PublishedCircuit.published_circuit_unitary PublishedCircuit.published_bonds_ten
+
+exit 0; 4.9 s

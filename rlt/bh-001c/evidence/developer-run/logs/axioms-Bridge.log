@@ -1,0 +1,6 @@
+$ /home/claude/rund/work/lean-4.21.0-linux/bin/lean /home/claude/rund/work/BridgeAxioms.lean
+'Bridge.gate_is_published' does not depend on any axioms
+'Bridge.D_is_published' does not depend on any axioms
+'Bridge.rotation_is_published' does not depend on any axioms
+
+exit 0; 0.2 s

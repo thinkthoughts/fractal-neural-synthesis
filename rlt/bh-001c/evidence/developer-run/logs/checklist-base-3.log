@@ -1,0 +1,27 @@
+$ /home/claude/rund/work/venv/bin/python -B -m src.xor_composite_network
+===========================================================================
+128x128 FRAKTAL NÖRAL AĞ İLE TAM (%100) XOR ÇÖZÜMÜ
+Her nöron (N1, N2, N3) bağımsız bir 128x128 Mandelbrot penceresinden beslenir:
+  - Nöron 1 (OR Ajanı)   : 128x128 Mandelbrot (cx=-0.055780, cy=0.806329, zoom=110.1x)
+  - Nöron 2 (NAND Ajanı) : 128x128 Mandelbrot (cx=-0.740191, cy=0.174654, zoom=3417.7x)
+  - Nöron 3 (AND Çıktı)  : 128x128 Mandelbrot (cx=-0.144732, cy=0.758854, zoom=4.5x)
+===========================================================================
+
+[Nöron 1 - OR]   : w1=+3.00, w2=+2.44, b=-0.12
+[Nöron 2 - NAND] : w1=-1.38, w2=-1.16, b=+2.08
+
+[Nöron 1 - OR (128x128)]   : w1=+3.00, w2=+2.44, b=-0.12
+[Nöron 2 - NAND (128x128)] : w1=-1.38, w2=-1.16, b=+2.08
+[Nöron 3 - Çıkış Eşikleyici] : v1=+6.00, v2=+6.00, b=-9.00
+
+XOR İleri Besleme Tablosu:
+---------------------------------------------------------------------------
+Girdi: (0, 0) -> Hedef: 0 | h1(OR)=0.471, h2(NAND)=0.889 | Çıktı Sigmoid=0.302 | Tahmin: 0 [BAŞARILI]
+Girdi: (0, 1) -> Hedef: 1 | h1(OR)=0.911, h2(NAND)=0.716 | Çıktı Sigmoid=0.681 | Tahmin: 1 [BAŞARILI]
+Girdi: (1, 0) -> Hedef: 1 | h1(OR)=0.947, h2(NAND)=0.670 | Çıktı Sigmoid=0.669 | Tahmin: 1 [BAŞARILI]
+Girdi: (1, 1) -> Hedef: 0 | h1(OR)=0.995, h2(NAND)=0.388 | Çıktı Sigmoid=0.332 | Tahmin: 0 [BAŞARILI]
+---------------------------------------------------------------------------
+[MÜKEMMEL] 128x128 Mandelbrot Nöral Ağı XOR Problemini %100 Doğrulukla Çözdü!
+[+] Çift katmanlı XOR görseli kaydedildi: /home/claude/rund/work/base/figures/xor_complete_network_128.png
+
+exit 0; 2.5 s

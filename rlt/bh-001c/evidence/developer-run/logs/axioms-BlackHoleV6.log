@@ -1,0 +1,23 @@
+$ /home/claude/rund/work/lean-4.21.0-linux/bin/lean /home/claude/rund/work/BlackHoleV6Axioms.lean
+'BlackHoleV6.Z9.ring_closure_add_mul' depends on axioms: [propext]
+'BlackHoleV6.Z9.I3_ideal_absorption' depends on axioms: [propext]
+'BlackHoleV6.Z9.Kerror_inter_I3_exact' does not depend on any axioms
+'BlackHoleV6.Z9.dr_semiring_homomorphism' depends on axioms: [propext]
+'BlackHoleV6.Z9.discrete_cotangent_vanishes' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.GKP.phi_enc_isometry' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.GKP.dual_retraction_left_inverse' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.GKP.projector_idempotent_self_adjoint' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.GKP.knill_laflamme_gauge_decoupling' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.YangBaxter.R_unitary' does not depend on any axioms
+'BlackHoleV6.YangBaxter.yang_baxter_eq' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.YangBaxter.entangling_maximal_concurrence' does not depend on any axioms
+'BlackHoleV6.YangBaxter.cayley_su2_unitary' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.NiemeierA8.cartan_A8_det_and_invariants' does not depend on any axioms
+'BlackHoleV6.NiemeierA8.cartan_A8_positive_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BlackHoleV6.NiemeierA8.glue_code_27_even_integral_no_extra_roots' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.Horizon.pure_state_purity_and_complementarity' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.Horizon.horizon_stress_quenching' does not depend on any axioms
+'BlackHoleV6.Horizon.raychaudhuri_defocusing_pos' depends on axioms: [propext, Quot.sound]
+'BlackHoleV6.Horizon.discrete_div_curl_zero' depends on axioms: [propext, Quot.sound]
+
+exit 0; 0.4 s

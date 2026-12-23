@@ -1,0 +1,11 @@
+$ /home/claude/rund/work/lean-4.21.0-linux/bin/lean /home/claude/clean_g/rlt/bh-001b/lean/AuditControls.lean
+/home/claude/clean_g/rlt/bh-001b/lean/AuditControls.lean:9:8: warning: declaration uses 'sorry'
+'Controls.uses_hidden' depends on axioms: [Controls.hidden]
+'Controls.uses_lookalike_namespace' depends on axioms: [Controls.Fake.propext]
+'Controls.uses_lookalike_suffix' depends on axioms: [Controls.propext2]
+'Controls.uses_sorry' depends on axioms: [sorryAx]
+'Controls.uses_native' depends on axioms: [Lean.ofReduceBool]
+'Controls.uses_allowed_but_unregistered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Controls.honest' does not depend on any axioms
+
+exit 0; 0.2 s

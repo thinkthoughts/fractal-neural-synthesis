@@ -1,0 +1,76 @@
+PASS         resources  45.8 GiB free
+PASS         001C seal  all files match
+PASS         sealed 001A and 001B evidence unchanged  
+NOTE         kernel binaries  {'nanoda': '54afb7ec7eba8d91e7c0d3068175079bacdd9ec91911acc741f8471cceac998b', 'oxilean': '3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f
+PASS         Lean toolchain hash  
+PASS         Lean version  
+PASS         Paper 7 archive hash  
+PASS         candidate is one commit on the upstream pin  63f5a2454754 on 2a93fe5e2dc0
+PASS         commit author is Dan Hawkley, with Claude credited  Dan Hawkley <113205256+thinkthoughts@users.noreply.github.com>
+PASS         candidate touches only the registered files  {'.github/workflows/lean4-verify.yml': 'M', 'lean/PublishedCircuitUnitarity.lean': 'A', 'lean/README.md': 'M', 'lean/SHA256SUMS.txt': 'M', 'lean/THEOR
+PASS         existing proof files are byte-identical  
+PASS         contributed file matches its registered hash  
+PASS         file header states licence, AI assistance, even scope and normalization  
+PASS         ported exporter compiles  
+PASS         upstream workflow read, new step present  7 steps
+PASS         upstream CI: Verify SHA-256 Checksums of Frozen Proof Files  
+PASS         upstream CI: Audit Static Purity & Theorem Inventory Parity  
+NOTE         upstream CI: Install Lean 4.21.0 via elan  replaced by the pinned Lean 4.21.0 binaries
+PASS         upstream CI: Verify Lean Toolchain Version  
+PASS         upstream CI: Kernel-Check XorBoundaryProof.lean (arXiv:2612.10752)  
+PASS         upstream CI: Kernel-Check WerracleProofV3.lean (arXiv:2609.33066)  
+PASS         upstream CI: Kernel-Check PublishedCircuitUnitarity.lean (Paper 7 v6.0 companion)  
+PASS         PR checklist: pytest passes  ['3 passed in 1.34s']
+PASS         PR checklist: core synthesis exits 0 and solves NAND and NOR  
+NOTE         core synthesis XOR search  solution reported: base False, candidate False
+PASS         PR checklist: core synthesis output equals the base, and repeats  
+PASS         PR checklist: XOR composite network solves XOR, same as the base  
+PASS         PR checklist: src/ and tests/ are byte-identical to the base  
+PASS         upstream general CI: flake8 and unittest  
+PASS         BlackHoleV6 compiles without warnings  
+PASS         BlackHoleV6: axioms equal the registered set for all 20 theorems  
+PASS         BlackHoleV6: export declares only standard axioms  ['propext', 'Quot.sound', 'Classical.choice']
+PASS         BlackHoleV6: export equals Lean's own terms  ['compared 1955 constants, 0 mismatches, axioms #[propext, Quot.sound, Classical.choice]']
+PASS         BlackHoleV6: export contains every registered theorem  945 theorems, 1955 declarations
+PASS         BlackHoleV6: Nanoda accepts every exported declaration  1955 of 1955 declarations
+PASS         BlackHoleV6: OxiLean accepts, every theorem listed  {'verified': 1770, 'unsupported': 0, 'rejected': 0}
+PASS         PublishedCircuitUnitarity compiles without warnings  
+PASS         PublishedCircuitUnitarity: axioms equal the registered set for all 8 theorems  
+PASS         PublishedCircuitUnitarity: export declares only standard axioms  ['propext', 'Quot.sound']
+PASS         PublishedCircuitUnitarity: export equals Lean's own terms  ['compared 1839 constants, 0 mismatches, axioms #[propext, Quot.sound]']
+PASS         PublishedCircuitUnitarity: export contains every registered theorem  888 theorems, 1839 declarations
+PASS         PublishedCircuitUnitarity: Nanoda accepts every exported declaration  1839 of 1839 declarations
+PASS         PublishedCircuitUnitarity: OxiLean accepts, every theorem listed  {'verified': 1661, 'unsupported': 0, 'rejected': 0}
+PASS         Bridge compiles without warnings  
+PASS         Bridge: axioms equal the registered set for all 3 theorems  
+PASS         Bridge: export declares only standard axioms  []
+PASS         Bridge: export equals Lean's own terms  ['compared 252 constants, 0 mismatches, axioms #[]']
+PASS         Bridge: export contains every registered theorem  28 theorems, 252 declarations
+PASS         Bridge: Nanoda accepts every exported declaration  252 of 252 declarations
+PASS         Bridge: OxiLean accepts, every theorem listed  {'verified': 193, 'unsupported': 0, 'rejected': 0}
+PASS         Refutations compiles without warnings  
+PASS         Refutations: axioms equal the registered set for all 9 theorems  
+PASS         Refutations: export declares only standard axioms  ['propext', 'Quot.sound']
+PASS         Refutations: export equals Lean's own terms  ['compared 1703 constants, 0 mismatches, axioms #[propext, Quot.sound]']
+PASS         Refutations: export contains every registered theorem  766 theorems, 1703 declarations
+PASS         Refutations: Nanoda accepts every exported declaration  1703 of 1703 declarations
+PASS         Refutations: OxiLean accepts, every theorem listed  {'verified': 1525, 'unsupported': 0, 'rejected': 0}
+PASS         control: axiom audit rejects 6 bad theorems and accepts the honest one  {'Controls.uses_hidden': True, 'Controls.uses_lookalike_namespace': True, 'Controls.uses_lookalike_suffix': True, 'Controls.uses_sorry': True, 'Contro
+PASS         control: Nanoda rejects a wrong statement on the main theorem  
+PASS         control: OxiLean rejects exactly that declaration  
+PASS         control: round trip detects the swap  
+PASS         control export written  
+PASS         control: export scan finds the hidden axiom  
+PASS         control: Nanoda refuses the hidden axiom  
+NOTE         OxiLean on the hidden-axiom export  exit 0, {'verified': 9, 'unsupported': 0, 'rejected': 0, 'wall_ms': 1}: plain replay checks proofs and leaves axiom policy to the audit
+PASS         control: an empty export passes Nanoda and is rejected by the declaration count  Nanoda ok=True, 0 declarations
+PASS         control: Lean rejects a mutant (normalization: one extra factor 2)  published_circuit_unitary: propext, sorryAx, Quot.sound
+PASS         control: Lean rejects a mutant (normalization: R factors left out)  published_circuit_unitary: propext, sorryAx, Quot.sound
+PASS         control: Lean rejects a mutant (gate scale D in place of D squared)  rotation_unitary: propext, sorryAx, Quot.sound
+PASS         control: Lean rejects a mutant (gate scale 1 for the unnormalized R)  R_int_unitary: sorryAx
+PASS         control: Lean rejects a mutant (composition: scales added)  circuit_preserves_inner: propext, sorryAx, Quot.sound
+PASS         control: Lean rejects a mutant (composition: a gate skipped)  circuit_preserves_inner: propext, sorryAx, Quot.sound
+PASS         control: Lean rejects a mutant (composition: R on one qubit twice)  published_circuit_unitary: propext, sorryAx, Quot.sound
+PASS         Lean circuit equals the published simulation (n = 10, depth 16, seed 0)  n=10 depth=16: 240 gates, 1024 amplitudes, max difference 6.47e-16, exact norm = scale = formula: True (9638 bits), reordered control differs by 6.94e
+
+RLT-BH-001C ACCEPTANCE PASS: 70/70 checks, peak disk 1.8 GiB, evidence in /home/claude/rund

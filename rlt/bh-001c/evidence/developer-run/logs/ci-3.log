@@ -1,0 +1,5 @@
+$ bash -e -c lean --version
+
+Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)
+
+exit 0; 0.0 s

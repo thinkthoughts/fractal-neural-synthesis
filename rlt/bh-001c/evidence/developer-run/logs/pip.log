@@ -1,0 +1,3 @@
+$ /home/claude/rund/work/venv/bin/python -m pip install -q --no-cache-dir numpy>=2,<3 scipy zstandard pyyaml matplotlib>=3.8 pytest flake8
+
+exit 0; 9.4 s

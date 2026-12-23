@@ -1,0 +1,19 @@
+$ /home/claude/rund/work/venv/bin/python -B -m src.fractal_neuron
+======================================================================
+HEDEF: TÜM KAPILARI (NAND, NOR ve XOR) %100 DOĞRULUKLA ÇÖZEN FRAKTAL PARAMETRELER
+======================================================================
+
+NAND Kapısı için 128x128 fraktal araması başlatılıyor...
+  [BAŞARILI] NAND Kapısı %100 Doğrulukla Çözüldü! (Adım 733)
+  Parametreler: cx=-0.740191, cy=0.174654, zoom=3417.7x
+  Ağırlıklar: w1=-1.370, w2=-1.169, bias=+2.074 (MSE: 0.3538)
+
+NOR Kapısı için 128x128 fraktal araması başlatılıyor...
+  [BAŞARILI] NOR Kapısı %100 Doğrulukla Çözüldü! (Adım 324)
+  Parametreler: cx=-0.523561, cy=0.525212, zoom=1123.5x
+  Ağırlıklar: w1=-1.469, w2=-2.518, bias=+0.151 (MSE: 0.2661)
+
+--------------------------------------------------
+XOR Kapısı için 128x128 Çift Fraktal Penceresi Aranıyor...
+
+exit 0; 28.1 s

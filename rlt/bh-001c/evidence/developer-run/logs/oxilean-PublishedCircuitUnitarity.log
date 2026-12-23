@@ -1,0 +1,4 @@
+$ /home/claude/rund/work/oxilean-verify --limits corpus --quiet --no-color --json-full --json /home/claude/rund/work/PublishedCircuitUnitarity.oxi.json /home/claude/rund/work/PublishedCircuitUnitarity.ndjson
+1661 verified · 0 unsupported · 0 rejected
+
+exit 0; 1.1 s

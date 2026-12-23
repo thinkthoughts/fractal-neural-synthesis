@@ -1,0 +1,3 @@
+$ /home/claude/rund/work/lean-4.21.0-linux/bin/lean --run /home/claude/rund/work/lean4export/Main.lean Refutations -- Refutations.R_scale_one_false Refutations.R_scale_four_false Refutations.rotation_scale_D_false Refutations.one_layer_value Refutations.sum_of_scales_false Refutations.missing_gate_factor_false Refutations.cnot_unitary Refutations.equal_qubits_false Refutations.projector_has_no_scale
+
+exit 0; 3.2 s

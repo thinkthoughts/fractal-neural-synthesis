@@ -1,0 +1,4 @@
+$ /home/claude/rund/work/oxilean-verify --limits corpus --quiet --no-color --json-full --json /home/claude/rund/work/tampered.oxi.json /home/claude/rund/work/tampered.ndjson
+1660 verified · 0 unsupported · 1 rejected
+
+exit 1; 1.1 s

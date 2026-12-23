@@ -1,0 +1,3 @@
+$ git -C /home/claude/rund/work/lean4export apply /home/claude/clean_g/rlt/bh-001c/lean/lean4export-4.21.patch
+
+exit 0; 0.0 s

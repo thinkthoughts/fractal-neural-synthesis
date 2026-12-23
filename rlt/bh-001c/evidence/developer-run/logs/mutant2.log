@@ -1,0 +1,55 @@
+$ /home/claude/rund/work/lean-4.21.0-linux/bin/lean /home/claude/rund/work/mutant2.lean
+/home/claude/rund/work/mutant2.lean:351:36: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a + b + c + d - e - 2*f - 2*h - 2*i - j - 2*k - l - 2*m - 2*n - o ≥ 1
+where
+ a := g.q * g.q
+ b := g.a * g.a
+ c := g.b * g.b
+ d := g.c * g.c
+ e := g.q * (g.q * (g.q * g.q))
+ f := g.q * (g.q * (g.a * g.a))
+ h := g.q * (g.q * (g.b * g.b))
+ i := g.q * (g.q * (g.c * g.c))
+ j := g.a * (g.a * (g.a * g.a))
+ k := g.a * (g.a * (g.b * g.b))
+ l := g.b * (g.b * (g.b * g.b))
+ m := g.a * (g.a * (g.c * g.c))
+ n := g.b * (g.b * (g.c * g.c))
+ o := g.c * (g.c * (g.c * g.c))
+/home/claude/rund/work/mutant2.lean:351:36: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a + b + c + d - 2*e - 2*f - h - 2*i - j - 2*k - l - 2*m - 2*n - o ≥ 1
+where
+ a := g.q * g.q
+ b := g.a * g.a
+ c := g.b * g.b
+ d := g.c * g.c
+ e := g.q * (g.q * (g.b * g.b))
+ f := g.q * (g.q * (g.a * g.a))
+ h := g.q * (g.q * (g.q * g.q))
+ i := g.q * (g.q * (g.c * g.c))
+ j := g.a * (g.a * (g.a * g.a))
+ k := g.a * (g.a * (g.b * g.b))
+ l := g.b * (g.b * (g.b * g.b))
+ m := g.a * (g.a * (g.c * g.c))
+ n := g.b * (g.b * (g.c * g.c))
+ o := g.c * (g.c * (g.c * g.c))
+/home/claude/rund/work/mutant2.lean:386:95: error: Application type mismatch: In the application
+  { gate := Gate.one k (gen l ↑k).rotation, scale := (gen l ↑k).D * (gen l ↑k).D, unitary := ⋯ }
+the argument
+  rotation_unitary ?m.11831
+has type
+  Unitary2 (Generator.D ?m.11831) (Generator.rotation ?m.11831) : Prop
+but is expected to have type
+  Gate.UnitaryUpTo ((gen l ↑k).D * (gen l ↑k).D) (Gate.one k (gen l ↑k).rotation) : Prop
+'PublishedCircuit.gate_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.circuit_preserves_inner' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.rotation_unitary' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.R_int_unitary' does not depend on any axioms
+'PublishedCircuit.published_scale' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_scale_pos' depends on axioms: [propext, Quot.sound]
+'PublishedCircuit.published_circuit_unitary' depends on axioms: [propext, sorryAx, Quot.sound]
+'PublishedCircuit.published_bonds_ten' depends on axioms: [propext, Quot.sound]
+
+exit 1; 5.9 s

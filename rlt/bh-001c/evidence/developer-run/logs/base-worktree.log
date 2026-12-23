@@ -1,0 +1,3 @@
+$ git -C /home/claude/rund/work/candidate worktree add -q --detach /home/claude/rund/work/base HEAD^
+
+exit 0; 0.3 s
