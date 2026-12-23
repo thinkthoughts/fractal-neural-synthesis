@@ -135,3 +135,12 @@ def fit(mean, pg):
 def ybe_residual(G):
     a, b = np.kron(G, I2), np.kron(I2, G)
     return float(np.linalg.norm(a @ b @ a - b @ a @ b))
+
+
+def haar_from_seed(sd, depth, n):
+    """Exactly Haar SU(2) from the same 32-byte seeds: normalised Gaussian quaternions."""
+    U = np.empty((len(sd), depth, n, 2, 2), complex)
+    for b, s in enumerate(sd):
+        q = rng_of(s, b"haar-local").standard_normal((depth, n, 4)); q /= np.linalg.norm(q, axis=-1, keepdims=True); w, x, y, z = np.moveaxis(q, -1, 0)
+        U[b, ..., 0, 0], U[b, ..., 0, 1], U[b, ..., 1, 0], U[b, ..., 1, 1] = w - 1j*z, -y - 1j*x, y - 1j*x, w + 1j*z
+    return U

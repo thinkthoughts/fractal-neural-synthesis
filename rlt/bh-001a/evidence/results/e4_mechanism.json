@@ -236,7 +236,7 @@
  },
  "haar_locals_depth99": {
   "yb": 16,
-  "cnot": 1,
+  "cnot": null,
   "dressed": 16,
   "iswap": 7
  },
@@ -432,5 +432,5 @@
   "braid": 512,
   "full": 1048576
  },
- "runtime_s": 90.56909370422363
+ "runtime_s": 86.14238452911377
 }

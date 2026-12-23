@@ -70,3 +70,13 @@ proportional to |p·q|, so it vanishes exactly when p ⊥ q.
 - C1 Rank correlation between |p·q| and half-cut entropy at depths 4 and 16, over random
   (p,q), with Cayley locals and with Haar locals. YBE-LINKED if the 95% CI excludes 0.
 - C2 Size of the link at depth 16, compared with the gain from switching to iSWAP.
+
+## Amendment 3 (written after C1)
+
+C1 gave a strong link with Cayley locals (Spearman −0.89 to −0.92). It also gave weak
+links with Haar locals at depths 4 and 8, where the output law is provably the same for
+every gate in the class. All gates in C1 shared one set of 256 seeds, so the bootstrap
+over gates understates the error. The C1 intervals are not used for conclusions.
+
+- D1 Repeat C1 with a separate, disjoint seed batch for every gate. The Haar arm is the
+  negative control: if its 95% CI excludes 0 at two or more of the three depths, D1 is void.

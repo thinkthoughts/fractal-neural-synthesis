@@ -5,13 +5,6 @@ from bhlib import *
 out = {}; t0 = time.time(); n, B, D = 10, 512, 4
 P = dict(X=X, Y=Y, Z=Z); sd = [seed(FRESH, i) for i in range(B)]
 L = locals_for(sd, D, n)
-def haar_from_seed(sd, depth, n):
-    """Exactly Haar SU(2) from the same 32-byte seeds: normalised Gaussian quaternions."""
-    U = np.empty((len(sd), depth, n, 2, 2), complex)
-    for b, s in enumerate(sd):
-        q = rng_of(s, b"haar-local").standard_normal((depth, n, 4)); q /= np.linalg.norm(q, axis=-1, keepdims=True); w, x, y, z = np.moveaxis(q, -1, 0)
-        U[b, ..., 0, 0], U[b, ..., 0, 1], U[b, ..., 1, 0], U[b, ..., 1, 1] = w - 1j*z, -y - 1j*x, y - 1j*x, w + 1j*z
-    return U
 H = haar_from_seed(sd, D, n)
 def s5(L, G): e = entropy(run(L, G, n, D), 5, n); return float(e.mean()), float(e.std(ddof=1) / math.sqrt(len(e)))
 out["B1_pauli_axes_depth4"] = {a + b: dict(ybe=ybe_residual(G) < 1e-12, cayley=s5(L, G), haar=s5(H, G))
@@ -31,7 +24,7 @@ for k, G in dict(yb=R, cnot=CNOT, dressed=DRESSED, iswap=ISWAP).items():
     h = []; run(H16, G, n, 16, hook=lambda l, s: h.append(entropy(s, 5, n))); prof[k] = np.array(h)
 def ci(x): m = x.mean(); w = 1.96 * x.std(ddof=1) / math.sqrt(len(x)); return [float(m), float(m - w), float(m + w)]
 out["haar_locals_by_depth"] = {k: v.mean(1).tolist() for k, v in prof.items()}
-out["haar_locals_depth99"] = {k: int(np.argmax(v.mean(1) >= .99 * page(5, n))) + 1 for k, v in prof.items()}
+out["haar_locals_depth99"] = {k: next((i + 1 for i, v2 in enumerate(v.mean(1)) if v2 >= .99 * page(5, n)), None) for k, v in prof.items()}
 out["haar_locals_paired_yb_minus_cnot_by_depth"] = [ci(prof["yb"][l] - prof["cnot"][l]) for l in range(16)]
 
 # ---- A7: no local layers, so braid moves are valid
